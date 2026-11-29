@@ -53,7 +53,7 @@ export const tokens = {
    {
     "name": "rg-accent",
     "value": "#1dfe1b",
-    "usage": "The single UI accent: primary button fill, focus ring, selected state, top of the score scale. Black text on it (15.6:1). Never as text on white: 1.3:1 fails."
+    "usage": "The single UI accent: primary button fill, focus ring, selected state, active tab, section card outlines, trend lines, top of the score scale. Black text on it (15.6:1). Never as text on white: 1.3:1 fails."
    },
    {
     "name": "rg-trail",
@@ -173,7 +173,7 @@ export const tokens = {
    {
     "name": "border-default",
     "value": "{rg-card-line}",
-    "usage": "Card and divider hairline on light (#D6D6D6, visible on the paper page)."
+    "usage": "Card and divider hairline on light (#D6D6D6, visible on the paper page). Section cards use `border-section` instead."
    },
    {
     "name": "border-strong",
@@ -184,6 +184,11 @@ export const tokens = {
     "name": "border-dark",
     "value": "{rg-dark-line}",
     "usage": "Card and divider hairline on dark."
+   },
+   {
+    "name": "border-section",
+    "value": "{rg-accent}",
+    "usage": "1px outline on every section card (`SectionCard`), on light and dark. Option C, approved by Aaron 2026-11-27. Flag: #1DFE1B on white is 1.3:1 and on paper about 1.2:1, under the 3:1 non-text minimum. Kept as decided; the white card on the paper page and the ink section label carry the separation, so the outline is never the only cue."
    },
    {
     "name": "focus-ring",
@@ -757,6 +762,7 @@ export const cssVars = {
  "--border-default": "var(--rg-card-line)",
  "--border-strong": "var(--rg-ink)",
  "--border-dark": "var(--rg-dark-line)",
+ "--border-section": "var(--rg-accent)",
  "--focus-ring": "var(--rg-accent)",
  "--score-high": "var(--rg-accent)",
  "--score-mid": "var(--rg-ink)",

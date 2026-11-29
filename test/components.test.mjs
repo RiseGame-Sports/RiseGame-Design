@@ -137,9 +137,11 @@ test('SectionCard header is ink on light, white on dark, in section-label', () =
   assert.match(light, /class="rg-section-label" style="color:var\(--text-heading\)"/);
   assert.match(light, /gap:var\(--section-label-gap\)/);
   assert.match(light, /box-shadow:var\(--shadow-card\)/);
+  assert.match(light, /border:1px solid var\(--border-section, var\(--rg-accent\)\)/);
   const dark = renderToStaticMarkup(createElement(SectionCard, { label: 'Tools', onDark: true }, 'x'));
   assert.match(dark, /class="rg-section-label" style="color:var\(--text-inverse\)"/);
   assert.match(dark, /box-shadow:none/);
+  assert.match(dark, /border:1px solid var\(--border-section, var\(--rg-accent\)\)/);
 });
 
 test('ToolList tints every second row', () => {

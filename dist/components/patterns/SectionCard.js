@@ -3,7 +3,8 @@ import React from 'react';
 
 // A labeled section: an uppercase section header (ink on light, white on dark) above one white card.
 // Stack sections in a column with `gap: var(--section-gap)`; the header sits `--section-label-gap` above its card.
-// No dashed boxes, no accent borders, no label set into the border line.
+// The card has a 1px accent outline (`border-section`), on light and dark: option C, approved by Aaron 2026-11-27.
+// No dashed boxes, no label set into the border line.
 export function SectionCard({
   label,
   children,
@@ -31,7 +32,7 @@ export function SectionCard({
       flexDirection: 'column',
       overflow: 'hidden',
       background: onDark ? 'var(--surface-dark-card)' : 'var(--surface-card)',
-      border: '1px solid ' + (onDark ? 'var(--border-dark)' : 'var(--border-default)'),
+      border: '1px solid var(--border-section, var(--rg-accent))',
       borderRadius: 'var(--radius-card)',
       padding,
       boxShadow: onDark ? 'none' : 'var(--shadow-card)',
