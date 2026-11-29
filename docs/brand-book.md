@@ -243,7 +243,7 @@ licensed files instead, change the font step in `scripts/build.mjs`.
 
 `docs/sources/` holds eight screenshots of RiseGame Tracker as it shipped before the Nov 2026 redesign (`Screenshot 2026-09-05 at 11.29.48 AM.png` to `11.31.30 AM.png`: parent home light and dark, My games, Track a game, pitch entry, the safe-result and on-base dialogs, baserunning). Use them for layout and flow only. They are not ground truth for styling.
 
-Where they disagree with this book, this book wins. Their green eyebrows set into fieldset card borders and green active tab labels break the green budget; sections use `SectionCard` and tab bars use `AppTabBar` instead. Their green is not the brand accent either: take every color from the tokens (`rg-accent` `#1DFE1B` is the UI accent, `rg-trail` stays inside the mark files).
+Where they disagree with this book, this book wins. Their green eyebrows set into the card border and green active tab labels fall outside where green goes; sections use `SectionCard` and tab bars use `AppTabBar` instead. Their green is not the brand accent either: take every color from the tokens (`rg-accent` `#1DFE1B` is the UI accent, `rg-trail` stays inside the mark files).
 
 ---
 

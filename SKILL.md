@@ -4,7 +4,7 @@ description: Use this skill to generate well-branded interfaces and assets for R
 user-invocable: true
 ---
 
-Start with `docs/brand-book.md`: the brand rules, the green budget and the hierarchy for every screen.
+Start with `docs/brand-book.md`: the brand rules, where green goes and the hierarchy for every screen.
 
 Then use what you need:
 

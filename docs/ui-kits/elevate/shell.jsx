@@ -74,9 +74,11 @@ function Spark({ points, width = 70, height = 24 }) {
   if (!points || points.length < 2) return <div style={{ width, height, borderBottom: '1px dashed var(--e-line)' }} />;
   const min = Math.min(...points), max = Math.max(...points), span = max - min || 1;
   const d = points.map((p, i) => (i / (points.length - 1)) * width + ',' + (height - ((p - min) / span) * (height - 4) - 2)).join(' ');
+  const area = d + ' ' + width + ',' + height + ' 0,' + height;
   return (
     <svg width={width} height={height} aria-hidden="true" style={{ display: 'block', overflow: 'visible' }}>
-      <polyline points={d} fill="none" stroke="var(--e-accent-fg)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <polygon points={area} fill="var(--rg-accent)" opacity=".12" />
+      <polyline points={d} fill="none" stroke="var(--rg-accent)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
@@ -93,10 +95,10 @@ function TrendChart({ entries, height = 150 }) {
     <div style={{ position: 'relative', padding: 'var(--space-4)' }}>
       <svg viewBox={'0 0 ' + w + ' ' + h} preserveAspectRatio="none" style={{ width: '100%', height, display: 'block' }}>
         <polygon points={area} fill="var(--rg-accent)" opacity=".12" />
-        <polyline points={line} fill="none" stroke="var(--e-accent-fg)" strokeWidth="1.4" vectorEffect="non-scaling-stroke" strokeLinejoin="round" />
+        <polyline points={line} fill="none" stroke="var(--rg-accent)" strokeWidth="1.4" vectorEffect="non-scaling-stroke" strokeLinejoin="round" />
       </svg>
       {pts.map((p, i) => (
-        <span key={i} style={{ position: 'absolute', left: 'calc(var(--space-4) + ' + (p[0] / w * 100) + '% - ' + (p[0] / w * 32) + 'px)', top: 'calc(var(--space-4) + ' + p[1] + 'px)', width: 6, height: 6, marginLeft: -3, marginTop: -3, borderRadius: 999, background: 'var(--e-accent-fg)' }} />
+        <span key={i} style={{ position: 'absolute', left: 'calc(var(--space-4) + ' + (p[0] / w * 100) + '% - ' + (p[0] / w * 32) + 'px)', top: 'calc(var(--space-4) + ' + p[1] + 'px)', width: 6, height: 6, marginLeft: -3, marginTop: -3, borderRadius: 999, background: 'var(--rg-accent)' }} />
       ))}
       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--e-mute)', letterSpacing: '.08em', textTransform: 'uppercase' }}>
         <span>{entries[0].date}</span><span>{entries[entries.length - 1].date}</span>

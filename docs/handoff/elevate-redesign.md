@@ -175,7 +175,10 @@ right (secondary outline, size sm, trailing `chevron-down`). Below it the athlet
   - Card name: Roboto 700, 10px, `.12em`, uppercase, muted.
   - Latest value: Barlow Condensed 700, **30px**, line-height 1.
   - Footer row: `"{n} entries"` (10px `.08em` uppercase muted) and a **54 × 20** sparkline:
-    2px accent polyline, round caps, no axes, no fill. Single-entry cards show a dashed baseline.
+    2px accent polyline, round caps, no axes, with a flat accent fill at 12% opacity under it
+    (one solid color, no gradient). Accent in light and dark. The latest value above is the text
+    cue, so the line is never the only carrier of the number. Single-entry cards show a dashed
+    baseline.
 - Empty group: dashed `1px` border, radius 4px, `padding 16px`, centered 11px `.08em` uppercase
   muted text `"No capture cards yet · {group}"`.
 
@@ -199,7 +202,9 @@ right (secondary outline, size sm, trailing `chevron-down`). Below it the athlet
   area polygon in accent at **12% opacity**, polyline in accent at `stroke-width 1.4` with
   `vector-effect: non-scaling-stroke`, and a **6px** accent dot at each entry. Axis labels are the
   first and last entry dates, 10px `.08em` uppercase muted, left and right.
-  In light chrome the line and dots switch to ink `#161616`; the 12% area fill stays accent.
+  The line, dots and fill stay accent in light and dark (Aaron, 2026-11-27). The fill is flat,
+  never a gradient. The accent line is 1.3:1 on white, under the 3:1 minimum for graphics; the
+  hero value is the text cue, so the line is never the only carrier of the number.
 - **Record entry panel**: two-up `Field` grid (value + date), a full-width notes `Field`, then a
   `size="lg"` primary button "Record entry", disabled until the value is non-empty.
 - **Entry history panel**: newest first, `min-height 52px` rows: value in Barlow Condensed 700
