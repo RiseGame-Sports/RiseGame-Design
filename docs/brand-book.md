@@ -166,11 +166,11 @@ Every product screen has one job. The layout, the type and the green all point a
 **Where green goes.** Accent appears only on:
 
 - the one primary button (and the Approve button on each join request);
-- the picked item in a picker (a 2px underline, never a fill);
+- the picked item (an accent border, fill or underline as Selected states describes, never a wash);
 - the active tab or nav item (a 2px bar);
 - section card outlines (1px, `border-section`);
 - trend lines (see Trend lines);
-- the Called strike and Swinging strike outline on the live pitch pad.
+- the Called strike and Swinging strike outline, and the In play fill, on the live pitch pad.
 
 Nothing else gets green: not headlines, eyebrows, links, icons, other card borders, section labels or avatars. Approved by Aaron on 2026-11-27, replacing the earlier three-moment budget.
 

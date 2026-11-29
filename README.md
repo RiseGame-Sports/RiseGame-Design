@@ -2,7 +2,7 @@
 
 The RiseGame design system as one package: design tokens, base styles, the brand marks and 31 React components. Every RiseGame project pulls from here so buttons, colors and type stay the same everywhere.
 
-The brand rules live in [`docs/brand-book.md`](docs/brand-book.md). Read the **Hierarchy and calls to action** section before building a screen: one green button per screen, and green only where the **Where green goes** list allows it.
+The brand rules live in [`docs/brand-book.md`](docs/brand-book.md). Read the **Hierarchy and calls to action** section before building a screen: one green button per screen (plus Approve on each join request), and green only where the **Where green goes** list allows it.
 
 ## Install
 
