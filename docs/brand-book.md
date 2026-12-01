@@ -100,7 +100,9 @@ button color. Retired / forbidden greens: HubSpot `#00FF03`, social `#7ED957`, s
 **Type.** Barlow Condensed 700 for every headline (line-height 1.02 to 1.08, no extra tracking);
 Roboto for body, UI and buttons: 400 body, 500 links and buttons, 700 for nav, eyebrows, badges
 and tags at 12px uppercase with 0.1em tracking. Two families, never a third. Fallbacks: Arial,
-then system sans.
+then system sans. Paper gets its own scale in pt (`print-h1` 20pt down to `print-h4` 10pt, body
+8pt, small 7.5pt, labels 7pt), used only for printed pages such as the game report and never on
+screens. Printed body text never goes below 8pt.
 
 **Spacing and layout.** 4px base scale (4 → 128). Content max 1200px, prose max 720px. Marketing
 sections run 96px vertical (48px tight); product UI works on 16 / 24px gutters, with 32px between sections and 16px inside cards. Controls are 32 /

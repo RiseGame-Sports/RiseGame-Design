@@ -41,3 +41,22 @@ test('cssVars matches flatVars', async () => {
   const { cssVars } = await import('../dist/tokens.js');
   assert.deepEqual(Object.keys(cssVars), flatVars(loadTokens()).map((v) => '--' + v.name));
 });
+
+test('print type scale is in pt, bold display, body at least 8pt, and pt stays on paper', () => {
+  const groups = loadTokens().type.groups;
+  const print = groups.filter((g) => g.name.startsWith('Print'));
+  assert.deepEqual(print.map((g) => g.name), ['Print display', 'Print body']);
+  for (const g of print) {
+    for (const s of g.styles) {
+      assert.match(s.fontSize, /^\d+(\.\d+)?pt$/, `${s.name} fontSize`);
+      if (g.family === 'display') assert.equal(s.fontWeight, 700, `${s.name} weight`);
+    }
+  }
+  const byName = new Map(print.flatMap((g) => g.styles.map((s) => [s.name, s])));
+  for (const name of ['print-body', 'print-body-medium']) {
+    assert.ok(parseFloat(byName.get(name).fontSize) >= 8, `${name} below 8pt`);
+  }
+  for (const g of groups.filter((g) => !print.includes(g))) {
+    for (const s of g.styles) assert.doesNotMatch(s.fontSize, /pt$/, `${s.name} uses pt outside print`);
+  }
+});

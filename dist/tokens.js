@@ -362,6 +362,83 @@ export const tokens = {
       "usage": "Section header above a product card. Uppercase, ink on light and white on dark (use `.rg-section-label`)."
      }
     ]
+   },
+   {
+    "name": "Print display",
+    "family": "display",
+    "styles": [
+     {
+      "name": "print-h1",
+      "fontSize": "20pt",
+      "lineHeight": 1.08,
+      "fontWeight": 700,
+      "sample": "Jordan Rivera",
+      "usage": "Player name on a printed report. Stands in for `h1`. Print only, never on screens."
+     },
+     {
+      "name": "print-h2",
+      "fontSize": "15pt",
+      "lineHeight": 1.08,
+      "fontWeight": 700,
+      "sample": ".412",
+      "usage": "Key numbers on a printed report. Stands in for `h2`. Print only, never on screens."
+     },
+     {
+      "name": "print-h3",
+      "fontSize": "12pt",
+      "lineHeight": 1.08,
+      "fontWeight": 700,
+      "sample": "At the plate",
+      "usage": "Card titles and stat tile numbers on paper. Stands in for `h3`. Print only, never on screens."
+     },
+     {
+      "name": "print-h4",
+      "fontSize": "10pt",
+      "lineHeight": 1.08,
+      "fontWeight": 700,
+      "sample": "Inning 3",
+      "usage": "At-bat inning, codes and chart titles on paper. Stands in for `h4`. Print only, never on screens."
+     }
+    ]
+   },
+   {
+    "name": "Print body",
+    "family": "body",
+    "styles": [
+     {
+      "name": "print-body",
+      "fontSize": "8pt",
+      "lineHeight": 1.4,
+      "fontWeight": 400,
+      "sample": "Lined out to center on a 2-1 count.",
+      "usage": "Body text on paper. Stands in for `body`. Never below 8pt. Print only, never on screens."
+     },
+     {
+      "name": "print-body-medium",
+      "fontSize": "8pt",
+      "lineHeight": 1.3,
+      "fontWeight": 500,
+      "sample": "2 for 4, 1 RBI",
+      "usage": "Emphasized body text on paper. Stands in for `body-medium`. Print only, never on screens."
+     },
+     {
+      "name": "print-small",
+      "fontSize": "7.5pt",
+      "lineHeight": 1.3,
+      "fontWeight": 400,
+      "sample": "Printed Dec 1, 2026",
+      "usage": "Meta lines, captions and the footer on paper. Stands in for `body-sm` and `caption`. Print only, never on screens."
+     },
+     {
+      "name": "print-label",
+      "fontSize": "7pt",
+      "lineHeight": 1.3,
+      "fontWeight": 700,
+      "letterSpacing": "0.1em",
+      "sample": "AT THE PLATE",
+      "usage": "Eyebrows and section labels on paper. Uppercase. Stands in for `eyebrow` and `section-label`. Print only, never on screens."
+     }
+    ]
    }
   ]
  },
