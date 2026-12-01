@@ -335,12 +335,12 @@ export interface ActionGroupProps extends React.HTMLAttributes<HTMLDivElement> {
 export declare function ActionGroup(props: ActionGroupProps): JSX.Element;
 
 /**
- * A labeled section: an uppercase section header above one white card with a 1px accent outline.
+ * A labeled section: an uppercase section header above one white card with a 1px gray hairline.
  */
 export interface SectionCardProps extends React.HTMLAttributes<HTMLElement> {
   /** Section header text, set uppercase in ink (white on dark). Never mute, never accent. */
   label?: string;
-  /** Set on black chrome: dark card and white label. The accent outline stays. */
+  /** Set on black chrome: dark card, dark hairline and white label. */
   onDark?: boolean;
   /** CSS padding inside the card. Default 0, so a ToolList or rows sit flush. */
   padding?: string;

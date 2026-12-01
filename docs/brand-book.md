@@ -115,7 +115,7 @@ dots, avatars and score chips. 15px exists only in legacy HubSpot email template
 pill-heavy unless asked.
 
 **Cards.** White on the paper `#F2F2F2` page (or `#161616` on the `#000` dark page), 1px hairline border `#D6D6D6` (`#2E2E2E` on dark), 8px
-radius, and a whisper of shadow at full strength: `0 1px 2px rgba(0,0,0,.06), 0 1px 1px rgba(0,0,0,.04)` (none on dark). Flat, not floating. Section cards are the one exception to the gray hairline: they take a 1px accent outline (`border-section`, see Sections). Interactive
+radius, and a whisper of shadow at full strength: `0 1px 2px rgba(0,0,0,.06), 0 1px 1px rgba(0,0,0,.04)` (none on dark). Flat, not floating. Interactive
 cards raise to `0 2px 8px rgba(0,0,0,.10)` and swap the border to ink (accent on dark). **No
 colored left-border accents. No gradient fills. No skeuomorphism.**
 
@@ -168,11 +168,10 @@ Every product screen has one job. The layout, the type and the green all point a
 - the one primary button (and the Approve button on each join request);
 - the picked item (an accent border, fill or underline as Selected states describes, never a wash);
 - the active tab or nav item (a 2px bar);
-- section card outlines (1px, `border-section`);
 - trend lines (see Trend lines);
 - the Called strike and Swinging strike outline, and the In play fill, on the live pitch pad.
 
-Nothing else gets green: not headlines, eyebrows, links, icons, other card borders, section labels or avatars. Approved by Aaron on 2026-11-27, replacing the earlier three-moment budget.
+Nothing else gets green: not headlines, eyebrows, links, icons, card borders (section cards included), section labels or avatars. Approved by Aaron on 2026-11-27, replacing the earlier three-moment budget; section card outlines came off the list on 2026-12-01 (Steve).
 
 **The action ladder.**
 - *Primary* is the `Button` `primary`: accent fill with a black label. One per screen.
@@ -186,7 +185,7 @@ Nothing else gets green: not headlines, eyebrows, links, icons, other card borde
 
 **Lists of tools and items.** Use `ToolList` with `ToolRow` children: one dark card holding rows, not a grid of separate boxes. Each row has a 40px `rg-dark-surface-3` tile with a white 22px outline icon, a title and a muted meta line, then a labeled `secondary` small button on the right. Don't use icon-only buttons for actions that lack a universal glyph. If a row has no button, the whole row is the tap target and ends in a muted `chevron-right`.
 
-**Sections.** Use `SectionCard`: an uppercase section header above one white card on the paper page (a dark card on dark). The header is ink `#161616` on light and white on dark, never mute, never accent, set in `section-label` (13px, one step above the 12px eyebrow). Sections are 32px apart (`section-gap`) and the header sits 10px above its card (`section-label-gap`), so there is always more space above a header than below it. Cards carry 16px of padding (`card-pad`). Each section card has a thin 1px accent outline (`border-section`, #1DFE1B) in place of the gray hairline, on light and on dark. Everything else stays: paper page on light, white cards (dark cards on dark), ink labels above the card (white on dark), spacing and row tints. In a list card, every second row takes the row tint: `surface-row-alt` paper on light, `surface-dark-row-alt` `#242424` on dark. This is option C, a plain outline, approved by Aaron on 2026-11-27. It is not the live Tracker style: the label sits above the card, never set into the top border. No dashed boxes. The outline is 1.3:1 on white, under the 3:1 non-text minimum; it is kept as decided because the white card on paper and the ink label already set the section apart.
+**Sections.** Use `SectionCard`: an uppercase section header above one white card on the paper page (a dark card on dark). The header is ink `#161616` on light and white on dark, never mute, never accent, set in `section-label` (13px, one step above the 12px eyebrow). Sections are 32px apart (`section-gap`) and the header sits 10px above its card (`section-label-gap`), so there is always more space above a header than below it. Cards carry 16px of padding (`card-pad`). Each section card has a 1px gray hairline: `border-section` (#D6D6D6) on light, `border-dark` (#2E2E2E) on dark. In a list card, every second row takes the row tint: `surface-row-alt` paper on light, `surface-dark-row-alt` `#242424` on dark. Steve ruled on 2026-12-01 that the hairline replaces the 1px accent outline of option C (Aaron, 2026-11-27): there was too much green on the screen. The label sits above the card, never set into the top border. No dashed boxes, no accent borders.
 
 **Trend lines.** A green (`rg-accent`) line with a faint, flat green fill under it. The fill is one solid color at low opacity, never a gradient. Use it on season cards, Capture metric tiles and locked reports, where the free plan shows the trend as a preview of what upgrading unlocks. The line stays green on light too, where it is 1.3:1 on white, under the 3:1 minimum for graphics. Kept as decided; label the latest value in text so the line is never the only carrier of the number.
 

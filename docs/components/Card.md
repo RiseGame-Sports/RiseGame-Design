@@ -11,4 +11,4 @@ Notes
 - Cards are white on the paper #F2F2F2 page; the shadow is the `shadow-card` token at full strength.
 - dark tone for black chrome; hover border goes accent there, ink on light.
 - No colored left-border accents, no gradient fills.
-- Section cards use `SectionCard`, which takes the 1px `border-section` accent outline instead of the gray hairline.
+- Section cards use `SectionCard`, which keeps the same gray hairline (`border-section` on light, `border-dark` on dark).

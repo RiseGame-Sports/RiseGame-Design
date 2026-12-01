@@ -35,7 +35,7 @@
   --border-default: var(--rg-card-line);
   --border-strong: var(--rg-ink);
   --border-dark: var(--rg-dark-line);
-  --border-section: var(--rg-accent);
+  --border-section: var(--rg-card-line);
   --focus-ring: var(--rg-accent);
   --score-high: var(--rg-accent);
   --score-mid: var(--rg-ink);

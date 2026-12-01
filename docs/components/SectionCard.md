@@ -1,6 +1,6 @@
 # SectionCard
 
-A labeled section of a product screen: an uppercase section header above one white card on the paper page, outlined in a thin 1px accent line.
+A labeled section of a product screen: an uppercase section header above one white card on the paper page, with a 1px gray hairline.
 
     <SectionCard label="Jump back in" onDark padding="12px 16px">…</SectionCard>
     <SectionCard label="Tools" onDark><ToolList>…</ToolList></SectionCard>
@@ -15,9 +15,9 @@ Spacing
 - Card content has `--card-pad` (16px) padding. The card carries the full-strength `shadow-card` on light and no shadow on dark.
 
 Outline
-- The card border is 1px `border-section` (#1DFE1B) on light and dark, in place of the gray hairline. This is option C, approved by Aaron on 2026-11-27.
-- The outline is 1.3:1 on white, under the 3:1 non-text minimum. It is kept as decided; the white card on paper and the ink label carry the separation.
+- The card border is a 1px gray hairline: `border-section` (#D6D6D6) on light, `border-dark` (#2E2E2E) on dark.
+- Steve, 2026-12-01: too much green on the screen, so the hairline replaces the 1px accent outline of option C (2026-11-27). Green stays on the one primary button, selected states and the active tab.
 
 Don't
-- Use dashed borders, a thicker or filled accent border, or a label set into the border line (the live Tracker style).
+- Use dashed borders, accent borders, or a label set into the border line (the live Tracker style).
 - Nest a SectionCard inside another.
