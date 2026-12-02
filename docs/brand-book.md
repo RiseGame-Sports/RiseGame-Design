@@ -172,6 +172,7 @@ Every product screen has one job. The layout, the type and the green all point a
 - the active tab or nav item (a 2px bar);
 - trend lines (see Trend lines);
 - the Called strike and Swinging strike outline, and the In play fill, on the live pitch pad.
+- share cards and report charts, on data marks only (hit dots, shooting rings, trend lines) and the logo's own trail; the number, result and summary stay white or ink.
 
 Nothing else gets green: not headlines, eyebrows, links, icons, card borders (section cards included), section labels or avatars. Approved by Aaron on 2026-11-27, replacing the earlier three-moment budget; section card outlines came off the list on 2026-12-01 (Steve).
 
