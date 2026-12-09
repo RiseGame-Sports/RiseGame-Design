@@ -47,7 +47,6 @@ export function SiteHeader({
       fontSize: 'var(--size-eyebrow)',
       fontWeight: 'var(--weight-bold)',
       letterSpacing: 'var(--tracking-eyebrow)',
-      textTransform: 'uppercase',
       textDecoration: 'none',
       color: active === label ? 'var(--rg-accent)' : 'var(--rg-white)',
       paddingBottom: 2,

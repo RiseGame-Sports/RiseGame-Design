@@ -1,12 +1,12 @@
 # SectionCard
 
-A labeled section of a product screen: an uppercase section header above one white card on the paper page, with a 1px gray hairline.
+A labeled section of a product screen: a Title Case section header above one white card on the paper page, with a 1px gray hairline.
 
     <SectionCard label="Jump back in" onDark padding="12px 16px">…</SectionCard>
     <SectionCard label="Tools" onDark><ToolList>…</ToolList></SectionCard>
 
 The consumer provides
-- `label`: the section name. It is set in `section-label` (13px uppercase) in `text-heading` ink on light and `text-inverse` white on dark, never mute, never accent.
+- `label`: the section name. It is set in `section-label` (13px Title Case) in `text-heading` ink on light and `text-inverse` white on dark, never mute, never accent.
 - Children: a ToolList (leave `padding` at 0) or free content (pass `padding`).
 - `onDark` on black chrome.
 

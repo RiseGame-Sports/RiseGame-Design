@@ -9,7 +9,7 @@ function Photo({ label, height = 320, ratio, style }) {
     }}>
       <span style={{
         fontFamily: 'var(--font-body)', fontSize: 11, fontWeight: 700, letterSpacing: '.1em',
-        textTransform: 'uppercase', color: '#8a8a8a', textAlign: 'center', padding: '0 16px',
+       , color: '#8a8a8a', textAlign: 'center', padding: '0 16px',
       }}>{label}</span>
     </div>
   );

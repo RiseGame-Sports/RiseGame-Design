@@ -16,7 +16,7 @@ export function StatTile({ value, label, tone = 'light', style, ...rest }) {
       }}>{value}</span>
       <span style={{
         fontFamily: 'var(--font-body)', fontSize: 'var(--size-caption)', fontWeight: 'var(--weight-bold)',
-        letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase',
+        letterSpacing: 'var(--tracking-eyebrow)',
         color: dark ? 'var(--rg-dark-mute)' : 'var(--text-muted)',
       }}>{label}</span>
     </div>

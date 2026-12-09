@@ -8,10 +8,10 @@ function CaptureTile({ card, onOpen }) {
       background: 'var(--e-panel)', border: '1px solid var(--e-line)',
       borderRadius: 'var(--radius-md)', cursor: 'pointer', textAlign: 'left', color: 'var(--e-ink)',
     }}>
-      <span style={{ fontSize: 10, fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>{card.name}</span>
+      <span style={{ fontSize: 10, fontWeight: 700, color: 'var(--e-mute)' }}>{card.name}</span>
       <span style={{ fontFamily: 'var(--font-display)', fontSize: 30, fontWeight: 700, lineHeight: 1 }}>{last.label}</span>
       <span style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: 8 }}>
-        <span style={{ fontSize: 10, color: 'var(--e-mute)', letterSpacing: '.08em', textTransform: 'uppercase' }}>{card.entries.length} {card.entries.length === 1 ? 'entry' : 'entries'}</span>
+        <span style={{ fontSize: 10, color: 'var(--e-mute)', }}>{card.entries.length} {card.entries.length === 1 ? 'Entry' : 'Entries'}</span>
         <Spark points={card.entries.map((e) => e.v)} width={54} height={20} />
       </span>
     </button>
@@ -19,7 +19,7 @@ function CaptureTile({ card, onOpen }) {
 }
 
 function EmptyGroup({ label }) {
-  return <div style={{ padding: 'var(--space-4)', border: '1px dashed var(--e-line)', borderRadius: 'var(--radius-md)', textAlign: 'center', fontSize: 11, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>No capture cards yet · {label}</div>;
+  return <div style={{ padding: 'var(--space-4)', border: '1px dashed var(--e-line)', borderRadius: 'var(--radius-md)', textAlign: 'center', fontSize: 11, color: 'var(--e-mute)' }}>No capture cards yet · {label}</div>;
 }
 
 function MetricsTab({ athlete, onOpen, onNew }) {
@@ -69,7 +69,7 @@ function AssignmentsTab({ athlete, onOpenWorkout }) {
             }}>{a.done ? <Icon name="check" size={15} /> : null}</span>
             <span style={{ flex: 1, minWidth: 0 }}>
               <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontSize: 18, fontWeight: 700, lineHeight: 1.1 }}>{a.title}</span>
-              <span style={{ display: 'block', fontSize: 10, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>{a.sport} · {a.status}</span>
+              <span style={{ display: 'block', fontSize: 10, fontWeight: 700, color: 'var(--e-mute)' }}>{a.sport} · {a.status}</span>
             </span>
             <Badge tone={a.done ? 'accent' : 'dark'}>{a.pts} pts</Badge>
           </button>
@@ -79,7 +79,7 @@ function AssignmentsTab({ athlete, onOpenWorkout }) {
       <Panel>
         <div style={{ display: 'flex', alignItems: 'baseline', gap: 'var(--space-2)', padding: 'var(--space-4)' }}>
           <span style={{ fontFamily: 'var(--font-display)', fontSize: 44, fontWeight: 700, lineHeight: 1 }}>{pts}</span>
-          <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>points earned</span>
+          <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--e-mute)' }}>Points Earned</span>
         </div>
       </Panel>
     </div>
@@ -96,13 +96,13 @@ function ProfileTab({ athlete }) {
       <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 'var(--space-2)', padding: 'var(--space-5) var(--space-4)' }}>
         <span style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 68, height: 68, background: 'var(--rg-accent)', color: 'var(--rg-black)', borderRadius: 'var(--radius-lg)', fontFamily: 'var(--font-display)', fontSize: 28, fontWeight: 700 }}>{athlete.initials}</span>
         <span style={{ fontFamily: 'var(--font-display)', fontSize: 26, fontWeight: 700, lineHeight: 1.05 }}>{athlete.name}</span>
-        <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>{athlete.hometown}</span>
+        <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--e-mute)' }}>{athlete.hometown}</span>
       </div>
       <GroupLabel>Details</GroupLabel>
       <Panel style={{ marginBottom: 'var(--space-5)' }}>
         {rows.map(([k, v], i) => (
           <div key={k} style={{ display: 'flex', alignItems: 'center', minHeight: 46, padding: '0 var(--space-4)', borderTop: i ? '1px solid var(--e-line)' : 0 }}>
-            <span style={{ flex: 1, fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>{k}</span>
+            <span style={{ flex: 1, fontSize: 11, fontWeight: 700, color: 'var(--e-mute)' }}>{k}</span>
             <span style={{ fontFamily: 'var(--font-display)', fontSize: 17, fontWeight: 700 }}>{v}</span>
           </div>
         ))}
@@ -110,7 +110,7 @@ function ProfileTab({ athlete }) {
           {athlete.sports.map((s) => <Tag key={s} onDark={dark}>{s}</Tag>)}
         </div>
         <div style={{ display: 'flex', alignItems: 'center', minHeight: 46, padding: '0 var(--space-4)', borderTop: '1px solid var(--e-line)' }}>
-          <span style={{ flex: 1, fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>Parents</span>
+          <span style={{ flex: 1, fontSize: 11, fontWeight: 700, color: 'var(--e-mute)' }}>Parents</span>
           <span style={{ fontSize: 13 }}>{athlete.parents.join(', ')}</span>
         </div>
       </Panel>
@@ -177,7 +177,7 @@ function CaptureCardScreen({ card, onBack }) {
             <div key={e.date} style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)', minHeight: 52, padding: '0 var(--space-4)', borderTop: i ? '1px solid var(--e-line)' : 0 }}>
               <span style={{ flex: 1 }}>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 700 }}>{e.label}</span>
-                <span style={{ display: 'block', fontSize: 10, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>{e.date}</span>
+                <span style={{ display: 'block', fontSize: 10, color: 'var(--e-mute)' }}>{e.date}</span>
               </span>
               <IconButton icon="trash-2" label="Delete entry" size="sm" onDark={dark} />
             </div>

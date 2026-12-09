@@ -368,18 +368,18 @@ export const tokens = {
       "fontSize": "12px",
       "lineHeight": 1.35,
       "fontWeight": 700,
-      "letterSpacing": "0.1em",
-      "sample": "GAME DAY",
-      "usage": "Nav, eyebrows, badges, tags. Always uppercase (use `.rg-eyebrow`)."
+      "letterSpacing": "0",
+      "sample": "Game Day",
+      "usage": "Nav, eyebrows, badges, tags. Title Case (use `.rg-eyebrow`)."
      },
      {
       "name": "section-label",
       "fontSize": "13px",
       "lineHeight": 1.35,
       "fontWeight": 700,
-      "letterSpacing": "0.1em",
-      "sample": "RECENT GAMES",
-      "usage": "Section header above a product card. Uppercase, ink on light and white on dark (use `.rg-section-label`)."
+      "letterSpacing": "0",
+      "sample": "Recent Games",
+      "usage": "Section header above a product card. Title Case, ink on light and white on dark (use `.rg-section-label`)."
      }
     ]
    },
@@ -454,9 +454,9 @@ export const tokens = {
       "fontSize": "7pt",
       "lineHeight": 1.3,
       "fontWeight": 700,
-      "letterSpacing": "0.1em",
-      "sample": "AT THE PLATE",
-      "usage": "Eyebrows and section labels on paper. Uppercase. Stands in for `eyebrow` and `section-label`. Print only, never on screens."
+      "letterSpacing": "0",
+      "sample": "At the Plate",
+      "usage": "Eyebrows and section labels on paper. Title Case. Stands in for `eyebrow` and `section-label`. Print only, never on screens."
      }
     ]
    }
@@ -804,8 +804,8 @@ export const tokens = {
   "tokens": [
    {
     "name": "tracking-eyebrow",
-    "value": "0.1em",
-    "usage": "Uppercase eyebrows, nav, badges, tags."
+    "value": "0",
+    "usage": "Eyebrows, nav, badges, tags (Title Case, no extra tracking)."
    },
    {
     "name": "tracking-display",
@@ -965,7 +965,7 @@ export const cssVars = {
  "--leading-heading": "1.08",
  "--leading-body": "1.55",
  "--leading-tight": "1.35",
- "--tracking-eyebrow": "0.1em",
+ "--tracking-eyebrow": "0",
  "--tracking-display": "0",
  "--tracking-tight": "-0.01em",
  "--dur-fast": "120ms",

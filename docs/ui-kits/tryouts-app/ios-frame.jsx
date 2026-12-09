@@ -184,7 +184,7 @@ function IOSList({ header, children, dark = false }) {
       {header && (
         <div style={{
           fontFamily: '-apple-system, system-ui', fontSize: 13,
-          color: hc, textTransform: 'uppercase',
+          color: hc,
           padding: '8px 36px 6px', letterSpacing: -0.08,
         }}>{header}</div>
       )}

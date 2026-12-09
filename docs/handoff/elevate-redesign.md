@@ -98,18 +98,18 @@ padding on the header.
 - Left: either the **R** lockup at `height 26px` (`assets/logos/risegame-r-white.png` on dark,
   `risegame-r-black.png` on light), `margin-left 8px`, `margin-right 4px`; or a 32px back
   IconButton (`chevron-left`) when the screen is pushed.
-- Center: title: Barlow Condensed 700, **20px**, line-height 1.05, `text-transform: uppercase`,
-  `letter-spacing .01em`. Optional sub-line beneath: Roboto 400, **11px**, muted color.
+- Center: title: Barlow Condensed 700, **20px**, line-height 1.05, Title Case,
+  . Optional sub-line beneath: Roboto 400, **11px**, muted color.
 - Right: slot for the role toggle, a Switch button, or an icon button.
 
 **Role toggle (`RoleToggle`)**: Parent | Coach
 - Container: `padding 2px`, panel background, `1px` line border, radius **4px**.
 - Buttons: `min-width 74px`, `height 30px`, radius **2px**. Active = accent fill `#1DFE1B` with
   `#000` label. Inactive = transparent with muted label.
-- Label: Roboto 700, **11px**, `letter-spacing .1em`, uppercase.
+- Label: Roboto 700, **11px**, Title Case.
 
 **Group label (`GroupLabel`)**: the section headers
-- Roboto 700, **10px**, `letter-spacing .14em`, uppercase, muted color.
+- Roboto 700, **10px**, Title Case, muted color.
 - Padding `0 16px`, `margin-bottom 8px`. Optional trailing 32px `plus` IconButton.
 
 **Panel (`Panel`)**: the grouped container
@@ -119,7 +119,7 @@ padding on the header.
 **Bottom tab bar (`AppTabBar`)**: `src/components/navigation/AppTabBar.jsx`
 - `display: grid`, equal columns, black background (white in light chrome), `border-top 1px`,
   `padding-bottom 8px`. Each item: `min-height 44px`, icon **22px**, label Roboto 700 **10px**
-  `letter-spacing .1em` uppercase.
+  Title Case.
 - Active color: `#1DFE1B` on dark. **In light chrome the active color is `#161616`**, not the
   accent: neon on white measures 1.38:1 and fails contrast. Accent stays a fill only.
 
@@ -129,7 +129,7 @@ padding on the header.
 for whom.
 
 - **Headline block**: padding `24px 16px 16px`.
-  - Eyebrow "THIS WEEK": Roboto 700, 10px, `.14em`, uppercase, accent on dark / ink on light.
+  - Eyebrow "This Week": Roboto 700, 10px, Title Case, accent on dark / ink on light.
   - Headline: Barlow Condensed 700, **34px**, line-height 1.02, `text-wrap: balance`. Copy is
     computed: `"{n} workouts still open across {m} athletes."`
 - **Your athletes**: `GroupLabel` + `Panel`. One row per athlete, `padding 12px 16px`, grid
@@ -137,31 +137,31 @@ for whom.
   - Initials tile: **44 × 44**, radius **4px**, accent fill, `#000` label, Barlow Condensed 700 18px.
     (Square, not circular; the brand has no circular geometry outside radio dots.)
   - Name: Barlow Condensed 700, **19px**, line-height 1.05.
-  - Sports line: Roboto 700, 10px, `.1em`, uppercase, muted, joined with ` · `,
+  - Sports line: Roboto 700, 10px, Title Case, muted, joined with ` · `,
     `white-space: nowrap; overflow: hidden; text-overflow: ellipsis`.
   - Stat pair: `{done}/{assigned} workouts` and `{n}% attendance`, value in Barlow Condensed 700
     14px, label in muted 11px.
   - Trailing `chevron-right`, 18px, muted.
   - Last row of the panel: full-width "＋ ADD ANOTHER ATHLETE", `min-height 46px`, Roboto 700
-    12px `.1em` uppercase, accent on dark / ink on light.
+    12px Title Case, accent on dark / ink on light.
 
 ### 2. Athlete detail: `AthleteScreens.jsx` → `AthleteDetail`
 
 Header shows the athlete name with sub-line `"{sport} · Age {n}"`, and a **Switch** button on the
 right (secondary outline, size sm, trailing `chevron-down`). Below it the athlete tab row
-(`src/components/navigation/Tabs.jsx`): Roboto 700 14px `.1em` uppercase, `gap 24px`,
+(`src/components/navigation/Tabs.jsx`): Roboto 700 14px Title Case, `gap 24px`,
 `border-bottom 1px`, active = ink/white label with a **2px accent underline**, inactive = muted.
 
 #### 2a. Assignments tab
-- `ProgressBar` at `padding 16px`: label "ASSIGNMENTS COMPLETE", value/max on the right, bar
+- `ProgressBar` at `padding 16px`: label "Assignments Complete", value/max on the right, bar
   `height 6px`, radius 2px, accent fill on line-colored track, width transition `280ms`.
-- "THIS WEEK" panel, one row per assignment, `min-height 62px`:
+- "This Week" panel, one row per assignment, `min-height 62px`:
   - Completion box **26 × 26**, radius 2px. Done = accent fill + `check` glyph in `#000`.
     Not done = transparent with `1px` line border.
-  - Title Barlow Condensed 700 **18px**; meta line Roboto 700 10px `.1em` uppercase muted,
+  - Title Barlow Condensed 700 **18px**; meta line Roboto 700 10px Title Case muted,
     `"{sport} · {status}"`.
   - Trailing points badge: accent tone when complete, dark/neutral tone when not.
-- "SEASON POINTS" panel: Barlow Condensed 700 **44px** value beside a 11px `.1em` uppercase
+- "Season Points" panel: Barlow Condensed 700 **44px** value beside a 11px Title Case
   "POINTS EARNED".
   **Proposal, verify.** The shipped app shows points per exercise but no total; confirm this
   number exists before building.
@@ -172,23 +172,23 @@ right (secondary outline, size sm, trailing `chevron-down`). Below it the athlet
   opens the new-card sheet.
 - **Capture tile**: 2-up grid, `gap 8px`, `padding 0 16px 24px`.
   - Panel background, `1px` line border, radius **4px**, `padding 12px`, `gap 6px`.
-  - Card name: Roboto 700, 10px, `.12em`, uppercase, muted.
+  - Card name: Roboto 700, 10px, Title Case, muted.
   - Latest value: Barlow Condensed 700, **30px**, line-height 1.
-  - Footer row: `"{n} entries"` (10px `.08em` uppercase muted) and a **54 × 20** sparkline:
+  - Footer row: `"{n} entries"` (10px Title Case muted) and a **54 × 20** sparkline:
     2px accent polyline, round caps, no axes, with a flat accent fill at 12% opacity under it
     (one solid color, no gradient). Accent in light and dark. The latest value above is the text
     cue, so the line is never the only carrier of the number. Single-entry cards show a dashed
     baseline.
-- Empty group: dashed `1px` border, radius 4px, `padding 16px`, centered 11px `.08em` uppercase
+- Empty group: dashed `1px` border, radius 4px, `padding 16px`, centered 11px Title Case
   muted text `"No capture cards yet · {group}"`.
 
 #### 2c. Profile tab
 - Avatar block: **68 × 68** accent tile, radius **8px**, Barlow Condensed 700 28px `#000`
-  initials; name at 26px; hometown 11px `.1em` uppercase muted.
-- DETAILS panel: label/value rows, `min-height 46px`: label 11px `.1em` uppercase muted,
+  initials; name at 26px; hometown 11px Title Case muted.
+- Details panel: label/value rows, `min-height 46px`: label 11px Title Case muted,
   value Barlow Condensed 700 17px, right-aligned. Then a sports chip row (`Tag`, `height 28px`,
   radius 2px, Roboto 500 14px), then a Parents row.
-- ATHLETE CODE panel: code in Barlow Condensed 700 **30px** with `letter-spacing .08em`, a
+- ATHLETE CODE panel: code in Barlow Condensed 700 **30px** with a
   secondary **Copy** button, and the caption "Used to sign in on the athlete app."
 
 ### 3. Capture card detail: `AthleteScreens.jsx` → `CaptureCardScreen`
@@ -201,14 +201,14 @@ right (secondary outline, size sm, trailing `chevron-down`). Below it the athlet
 - **Trend panel**: `padding 16px`. SVG, `height 150px`, `preserveAspectRatio: none`:
   area polygon in accent at **12% opacity**, polyline in accent at `stroke-width 1.4` with
   `vector-effect: non-scaling-stroke`, and a **6px** accent dot at each entry. Axis labels are the
-  first and last entry dates, 10px `.08em` uppercase muted, left and right.
+  first and last entry dates, 10px Title Case muted, left and right.
   The line, dots and fill stay accent in light and dark (Aaron, 2026-11-27). The fill is flat,
   never a gradient. The accent line is 1.3:1 on white, under the 3:1 minimum for graphics; the
   hero value is the text cue, so the line is never the only carrier of the number.
 - **Record entry panel**: two-up `Field` grid (value + date), a full-width notes `Field`, then a
   `size="lg"` primary button "Record entry", disabled until the value is non-empty.
 - **Entry history panel**: newest first, `min-height 52px` rows: value in Barlow Condensed 700
-  20px, date beneath in 10px `.08em` uppercase muted, trailing `trash-2` IconButton.
+  20px, date beneath in 10px Title Case muted, trailing `trash-2` IconButton.
 
 ### 4. New capture card sheet: `CoachScreens.jsx` → `NewCardSheet`
 
@@ -217,7 +217,7 @@ screen container must be `position: relative`).
 
 - Sheet: panel background, `border-top 1px`, radius **8px 8px 0 0**, `padding 16px`,
   `gap 16px`, `max-height 82%`, scrolls internally.
-- Title "NEW BASEBALL CARD" Barlow Condensed 700 **24px** uppercase; trailing ghost **Done**.
+- Title "New Baseball Card" Barlow Condensed 700 **24px** Title Case; trailing ghost **Done**.
 - Fields: Name, Description (hint "Optional"), then a two-up Type `Select`
   (speed / height / weight / distance / custom) + Unit `Input` (hint "lbs, mph, s, %").
 - **Decimal places**: 4-up grid, `gap 6px`. Each cell radius **4px**, `1px` line border, the
@@ -233,7 +233,7 @@ screen container must be `position: relative`).
   "＋ CREATE ANOTHER TEAM".
 - **Whiteboards**: the one accent *surface* on the screen: full-width accent block,
   `min-height 62px`, radius **8px**, `#000` content, `layout-dashboard` glyph, title in Barlow
-  Condensed 700 20px uppercase, sub-line Roboto 500 11px, trailing chevron.
+  Condensed 700 20px Title Case, sub-line Roboto 500 11px, trailing chevron.
   **Verify** this deserves top billing.
 - ASSISTANT COACH ACCESS panel: 12px/1.5 muted paragraph, then a secondary full-width
   **Join as assistant coach** with a `key-round` glyph.
@@ -253,14 +253,14 @@ Step 1 of 3 ("Name & sport"). Header carries a trailing `x` IconButton to cancel
 
 ### 7. Coach: Workout detail, `CoachScreens.jsx` → `WorkoutDetail`
 
-- Title: Barlow Condensed 700 **38px**, line-height 1.02, uppercase. Badge row beneath:
+- Title: Barlow Condensed 700 **38px**, line-height 1.02, Title Case. Badge row beneath:
   accent sport badge, dark "Template" badge, dark total-points badge, `gap 6px`.
 - EXERCISES panel, one row per exercise, grid `28px | 1fr | auto`, `padding 16px`:
   ordinal in Barlow Condensed 700 20px accent (ink in light chrome); name 19px; spec line
-  (`60s`, `3 sets × 10 reps`) 10px `.1em` uppercase muted; description 12px/1.5 muted;
+  (`60s`, `3 sets × 10 reps`) 10px Title Case muted; description 12px/1.5 muted;
   trailing points badge.
-- ASSIGNED ATHLETES: dashed `1px` block, radius 8px, `padding 24px`, centered 11px `.08em`
-  uppercase muted "No athletes assigned yet". After assigning, becomes a panel of athlete rows
+- ASSIGNED ATHLETES: dashed `1px` block, radius 8px, `padding 24px`, centered 11px 
+  Title Case muted "No Athletes Assigned Yet". After assigning, becomes a panel of athlete rows
   (30px initials tile, name, accent "Assigned" badge) plus a confirmation `Toast`.
 - Sticky footer: primary `size="lg"` **Assign to athletes** → becomes disabled **Assigned**.
 
@@ -314,7 +314,7 @@ Step 1 of 3 ("Name & sport"). Header carries a trailing `x` IconButton to cancel
 - New card sheet: Name required; **Create** disabled until non-empty.
 - Workout builder step 1: title required; **Next** disabled until non-empty.
 
-**Empty states**: dashed border, uppercase micro-type, and the fix offered inline (see the
+**Empty states**: dashed border, Title Case micro-type, and the fix offered inline (see the
 copy in each screen above). Voice rule: name the mess, then show the fix.
 
 **Responsive**: the design is fixed-width phone. If a tablet layout is needed, the two-up
@@ -391,8 +391,7 @@ non-text indicator.
   tracking. Sizes in use: 120 / 52 / 44 / 38 / 34 / 30 / 26 / 24 / 20 / 19 / 18 / 17 / 14.
 - Body/UI: **Roboto**: 400 body, 500 links and buttons, 700 nav, eyebrows, badges, tags.
   Sizes: 18 / 16 / 14 / 13 / 12 / 11 / 10. Body line-height 1.55.
-- Eyebrow/nav/badge treatment: Roboto 700, uppercase, `letter-spacing .1em`
-  (`.12em` to `.14em` on the 10px group labels).
+- Eyebrow/nav/badge treatment: Roboto 700, Title Case, no extra tracking (0.4.0).
 - Fallbacks: Arial, then system sans. **Never a third family.**
 
 **Spacing**: 4px base: 4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96 · 128.

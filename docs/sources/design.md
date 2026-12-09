@@ -64,7 +64,7 @@ From live risegame.com:
 |---|---|---|
 | Headlines (H1–H4) | **Barlow Condensed** | 700 |
 | Body, UI, buttons | **Roboto** | 400 body; 500 links/buttons; 700 nav |
-| Nav / tags | Roboto 700, uppercase, tracking ~0.1em | |
+| Nav / tags | Roboto 700, Title Case, no extra tracking (was uppercase with 0.1em before 0.4.0) | |
 
 Fallback if web fonts unavailable: system sans for UI; do not introduce a third family. HubSpot may fall back to Arial; new templates prefer Roboto → Arial.
 

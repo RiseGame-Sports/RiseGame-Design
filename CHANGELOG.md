@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0
+
+- Title Case in place of all caps (Steve, 2026-12-09: "I prefer title case throughout."). `text-transform: uppercase` is gone from `.rg-eyebrow`, `.rg-section-label` and every component that had it: Badge, Tabs, AppTabBar, SiteHeader nav, SectionHeading, StatTile, ProgressBar and ScoreScale. Labels now render as typed, so write them in Title Case. Body copy, messages and descriptions stay sentence case.
+- Tracking: the 0.1em letter-spacing existed only for caps, so `tracking-eyebrow` is now 0 and the `eyebrow`, `section-label` and `print-label` styles use 0. Components keep reading `var(--tracking-eyebrow)`, so apps pick up the change with no code edit. The 0.1em figure is gone from the docs.
+- The My games result badge (Won, Lost, Tied) is no longer a special case: every badge is Title Case now.
+- Docs: brand book copy rules, component docs, `SKILL.md`, `README.md`, the eyebrow guideline card, the UI kits (including Elevate) and the Elevate handoff drop uppercase and the matching tracking. Sample text in tokens (`eyebrow`, `section-label`, `print-label`) is Title Case.
+- Apps and sites that typed labels in caps by hand, or applied `text-transform: uppercase` themselves, need to change those too.
 ## 0.3.0
 
 - App radii (Steve and Aaron, 2026-12-07, from the approved app polish comps): new tokens `radius-app-control` 12px (buttons, chips, option tiles, inputs, segmented tracks, toasts, icon buttons), `radius-app-card` 16px (cards, panels, dialogs), `radius-app-sheet` 20px (a sheet's top corners), `radius-app-inner` 10px (a segment in a track, the date chip), `radius-app-tag` 8px (team and number tags) and `radius-app-badge` 6px. Rounded corners on every RiseGame app screen; print, PDF and share images keep the web radii. Web tokens and the React components are unchanged.

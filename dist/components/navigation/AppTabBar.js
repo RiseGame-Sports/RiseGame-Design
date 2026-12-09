@@ -61,8 +61,7 @@ export function AppTabBar({
         fontFamily: 'var(--font-body)',
         fontSize: 10,
         fontWeight: 'var(--weight-bold)',
-        letterSpacing: 'var(--tracking-eyebrow)',
-        textTransform: 'uppercase'
+        letterSpacing: 'var(--tracking-eyebrow)'
       }
     }, item.lines ? /*#__PURE__*/React.createElement(React.Fragment, null, item.lines[0], /*#__PURE__*/React.createElement("br", null), item.lines[1]) : item.label));
   }));

@@ -1,6 +1,6 @@
 import React from 'react';
 
-// A labeled section: an uppercase section header (ink on light, white on dark) above one white card.
+// A labeled section: a Title Case section header (ink on light, white on dark) above one white card.
 // Stack sections in a column with `gap: var(--section-gap)`; the header sits `--section-label-gap` above its card.
 // The card has a 1px gray hairline: `border-section` on light, `border-dark` on dark (Steve, 2026-12-01).
 // No dashed boxes, no accent borders, no label set into the border line.

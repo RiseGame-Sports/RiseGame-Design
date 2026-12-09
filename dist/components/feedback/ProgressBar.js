@@ -25,7 +25,6 @@ export function ProgressBar({
       fontSize: 'var(--size-caption)',
       fontWeight: 'var(--weight-bold)',
       letterSpacing: 'var(--tracking-eyebrow)',
-      textTransform: 'uppercase',
       color: onDark ? 'var(--rg-dark-mute)' : 'var(--text-muted)'
     }
   }, /*#__PURE__*/React.createElement("span", null, label), /*#__PURE__*/React.createElement("span", null, value, " / ", max)) : null, /*#__PURE__*/React.createElement("div", {

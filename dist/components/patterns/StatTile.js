@@ -33,7 +33,6 @@ export function StatTile({
       fontSize: 'var(--size-caption)',
       fontWeight: 'var(--weight-bold)',
       letterSpacing: 'var(--tracking-eyebrow)',
-      textTransform: 'uppercase',
       color: dark ? 'var(--rg-dark-mute)' : 'var(--text-muted)'
     }
   }, label));

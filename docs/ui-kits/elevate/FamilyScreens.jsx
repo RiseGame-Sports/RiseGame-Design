@@ -23,7 +23,7 @@ function ReportsScreen({ role, onRole }) {
               <span style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 34, height: 34, background: 'var(--rg-accent)', color: 'var(--rg-black)', borderRadius: 'var(--radius-md)', fontFamily: 'var(--font-display)', fontSize: 14, fontWeight: 700 }}>{a.initials}</span>
               <span style={{ flex: 1, minWidth: 0 }}>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontSize: 18, fontWeight: 700, lineHeight: 1.1, color: 'var(--e-ink)' }}>{a.name}</span>
-                <span style={{ display: 'block', fontSize: 10, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>{a.sports[0]} · Spring 2026 tryouts</span>
+                <span style={{ display: 'block', fontSize: 10, fontWeight: 700, color: 'var(--e-mute)' }}>{a.sports[0]} · Spring 2026 tryouts</span>
               </span>
               <Button size="sm" onDark={dark}>Request</Button>
             </div>
@@ -31,7 +31,7 @@ function ReportsScreen({ role, onRole }) {
         </Panel>
         <GroupLabel>Delivered</GroupLabel>
         <div style={{ padding: '0 var(--space-4) var(--space-6)' }}>
-          <div style={{ padding: 'var(--space-5)', border: '1px dashed var(--e-line)', borderRadius: 'var(--radius-lg)', textAlign: 'center', fontSize: 11, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>Nothing delivered yet</div>
+          <div style={{ padding: 'var(--space-5)', border: '1px dashed var(--e-line)', borderRadius: 'var(--radius-lg)', textAlign: 'center', fontSize: 11, color: 'var(--e-mute)' }}>Nothing delivered yet</div>
         </div>
       </Scroll>
     </Screen>

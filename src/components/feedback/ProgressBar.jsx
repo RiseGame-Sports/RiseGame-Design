@@ -8,7 +8,7 @@ export function ProgressBar({ value = 0, max = 100, label, onDark = false, heigh
         <div style={{
           display: 'flex', justifyContent: 'space-between',
           fontFamily: 'var(--font-body)', fontSize: 'var(--size-caption)', fontWeight: 'var(--weight-bold)',
-          letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase',
+          letterSpacing: 'var(--tracking-eyebrow)',
           color: onDark ? 'var(--rg-dark-mute)' : 'var(--text-muted)',
         }}>
           <span>{label}</span><span>{value} / {max}</span>

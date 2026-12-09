@@ -153,3 +153,12 @@ test('ToolList tints every second row', () => {
   const dark = renderToStaticMarkup(createElement(ToolList, { onDark: true }, ...rows));
   assert.equal(dark.split('background:var(--surface-dark-row-alt)').length - 1, 1);
 });
+
+test('no component or base style forces uppercase (Title Case throughout, 0.4.0)', () => {
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+  for (const f of walk(path.join(root, 'src'))) {
+    if (!/\.(jsx|js|css)$/.test(f)) continue;
+    assert.doesNotMatch(fs.readFileSync(f, 'utf8'), /text-?transform\s*:\s*['"]?uppercase/i, f);
+  }
+});

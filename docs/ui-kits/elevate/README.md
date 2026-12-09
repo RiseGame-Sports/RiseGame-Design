@@ -17,7 +17,7 @@ What changed is the design.
 | Values as plain text | Values are the loudest thing on screen: condensed numerals at 30 to 52px, with a sparkline on every capture tile |
 | Green outline buttons everywhere | One accent primary per screen; secondary is a white outline; tertiary is accent text |
 | Circular initials avatars | Square accent tiles; the brand has no circular geometry outside radio dots |
-| Empty states as gray sentences | Dashed hairline blocks in uppercase micro-type, with the fix offered inline |
+| Empty states as gray sentences | Dashed hairline blocks in Title Case micro-type, with the fix offered inline |
 
 ## Click-through
 

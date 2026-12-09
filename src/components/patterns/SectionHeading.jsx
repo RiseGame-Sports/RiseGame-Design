@@ -11,7 +11,7 @@ export function SectionHeading({ eyebrow, title, body, align = 'left', onDark = 
       {eyebrow ? (
         <span style={{
           fontFamily: 'var(--font-body)', fontSize: 'var(--size-eyebrow)', fontWeight: 'var(--weight-bold)',
-          letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase', color: 'var(--rg-accent)',
+          letterSpacing: 'var(--tracking-eyebrow)', color: 'var(--rg-accent)',
         }}>{eyebrow}</span>
       ) : null}
       <Tag style={{

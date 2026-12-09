@@ -8,7 +8,7 @@ function StepDots({ step }) {
         <span key={l} style={{
           display: 'inline-flex', alignItems: 'center', gap: 'var(--space-2)',
           fontFamily: 'var(--font-body)', fontSize: 'var(--size-eyebrow)', fontWeight: 700,
-          letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase',
+          
           color: i <= step ? 'var(--rg-ink)' : 'var(--text-muted)',
         }}>
           <span style={{

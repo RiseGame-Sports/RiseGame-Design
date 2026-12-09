@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * The risegame.com header: black bar, white wordmark, uppercase Roboto 700 nav,
+ * The risegame.com header: black bar, white wordmark, Title Case Roboto 700 nav,
  * outline CTA on the right.
  * @startingPoint section="Navigation" subtitle="Marketing site header, tabs and app tab bar" viewport="700x300"
  */

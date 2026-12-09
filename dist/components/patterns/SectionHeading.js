@@ -27,7 +27,6 @@ export function SectionHeading({
       fontSize: 'var(--size-eyebrow)',
       fontWeight: 'var(--weight-bold)',
       letterSpacing: 'var(--tracking-eyebrow)',
-      textTransform: 'uppercase',
       color: 'var(--rg-accent)'
     }
   }, eyebrow) : null, /*#__PURE__*/React.createElement(Tag, {

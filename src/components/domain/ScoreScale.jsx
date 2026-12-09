@@ -7,7 +7,7 @@ export function ScoreScale({ max = 5, value, onChange, size = 'md', readOnly = f
       {label ? (
         <span style={{
           fontFamily: 'var(--font-body)', fontSize: 'var(--size-caption)', fontWeight: 'var(--weight-bold)',
-          letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase',
+          letterSpacing: 'var(--tracking-eyebrow)',
           color: onDark ? 'var(--rg-dark-mute)' : 'var(--text-muted)',
         }}>{label}</span>
       ) : null}

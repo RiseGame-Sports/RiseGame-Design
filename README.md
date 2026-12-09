@@ -71,6 +71,10 @@ Screen references and foundation cards live in the repo but are not part of the 
 
 The kit pages load `docs/ui-kits/ds-bundle.js`, which `npm run build` generates and git ignores. Run the build once, then open a kit's `index.html` in a browser.
 
+## Copy case
+
+Title Case throughout: nav, tabs, eyebrows, section labels, badges, tags, buttons and headlines. Sentence case for body copy, messages and descriptions. Nothing is set in all caps; `.rg-eyebrow` and `.rg-section-label` no longer apply `text-transform: uppercase` (0.4.0).
+
 ## Logos
 
 `Logo`, `SiteHeader` and `Testimonial` load the marks bundled in `assets/logos` through `new URL(..., import.meta.url)`, which Vite, webpack 5, Next.js and Parcel handle automatically. Import them from `@risegame/design-system/logo` (`Logo`) and `@risegame/design-system/marketing` (`SiteHeader`, `Testimonial`). Importing the main entry no longer emits the eight logo PNGs; an app gets them only when it imports `@risegame/design-system/logo`. To serve them from your own folder or a CDN, pass `assetBase="/brand/"`.

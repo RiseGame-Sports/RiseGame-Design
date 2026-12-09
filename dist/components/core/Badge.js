@@ -46,7 +46,6 @@ export function Badge({
       fontSize: 'var(--size-eyebrow)',
       fontWeight: 'var(--weight-bold)',
       letterSpacing: 'var(--tracking-eyebrow)',
-      textTransform: 'uppercase',
       lineHeight: 1,
       borderRadius: 'var(--radius-sm)',
       ...TONES[tone],

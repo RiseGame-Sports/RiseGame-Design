@@ -14,7 +14,7 @@ function CoachTeams({ role, onRole, onBuild }) {
             <p style={{ margin: 0, fontSize: 12, lineHeight: 1.5, color: 'var(--e-mute)', maxWidth: 230 }}>Set up a team to manage athletes and assign workouts. No spreadsheets, no group texts.</p>
             <Button size="lg" style={{ marginTop: 4 }}>Get started</Button>
           </div>
-          <button style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, width: '100%', minHeight: 46, background: 'transparent', border: 0, borderTop: '1px solid var(--e-line)', color: 'var(--e-accent-fg)', cursor: 'pointer', fontFamily: 'var(--font-body)', fontSize: 12, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase' }}>
+          <button style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, width: '100%', minHeight: 46, background: 'transparent', border: 0, borderTop: '1px solid var(--e-line)', color: 'var(--e-accent-fg)', cursor: 'pointer', fontFamily: 'var(--font-body)', fontSize: 12, fontWeight: 700, }}>
             <Icon name="plus" size={15} />Create another team
           </button>
         </Panel>
@@ -23,7 +23,7 @@ function CoachTeams({ role, onRole, onBuild }) {
           <button onClick={onBuild} style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)', width: '100%', minHeight: 62, padding: '0 var(--space-4)', background: 'var(--rg-accent)', color: 'var(--rg-black)', border: 0, borderRadius: 'var(--radius-lg)', cursor: 'pointer', textAlign: 'left' }}>
             <Icon name="layout-dashboard" size={22} />
             <span style={{ flex: 1 }}>
-              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 700, textTransform: 'uppercase' }}>Whiteboards</span>
+              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 700 }}>Whiteboards</span>
               <span style={{ display: 'block', fontSize: 11, fontWeight: 500 }}>Build a workout, assign it to athletes</span>
             </span>
             <Icon name="chevron-right" size={18} />
@@ -90,7 +90,7 @@ function WorkoutDetail({ onBack }) {
       <TopBar title="Workout" onBack={onBack} right={<IconButton icon="pencil" label="Edit workout" onDark={dark} size="sm" />} />
       <Scroll>
         <div style={{ padding: 'var(--space-5) var(--space-4) var(--space-4)' }}>
-          <h2 style={{ margin: 0, fontFamily: 'var(--font-display)', fontSize: 38, lineHeight: 1.02, textTransform: 'uppercase', color: 'var(--e-ink)' }}>{w.title}</h2>
+          <h2 style={{ margin: 0, fontFamily: 'var(--font-display)', fontSize: 38, lineHeight: 1.02, color: 'var(--e-ink)' }}>{w.title}</h2>
           <div style={{ display: 'flex', gap: 6, marginTop: 'var(--space-3)', flexWrap: 'wrap' }}>
             <Badge tone="accent">{w.sport}</Badge>
             {w.template ? <Badge tone="dark">Template</Badge> : null}
@@ -104,7 +104,7 @@ function WorkoutDetail({ onBack }) {
               <span style={{ fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 700, color: 'var(--e-accent-fg)' }}>{e.n}</span>
               <span>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontSize: 19, fontWeight: 700, lineHeight: 1.1 }}>{e.name}</span>
-                <span style={{ display: 'block', fontSize: 10, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)', margin: '2px 0 4px' }}>{e.spec}</span>
+                <span style={{ display: 'block', fontSize: 10, fontWeight: 700, color: 'var(--e-mute)', margin: '2px 0 4px' }}>{e.spec}</span>
                 <span style={{ display: 'block', fontSize: 12, lineHeight: 1.5, color: 'var(--e-mute)' }}>{e.note}</span>
               </span>
               <Badge tone="dark">{e.pts} pts</Badge>
@@ -124,7 +124,7 @@ function WorkoutDetail({ onBack }) {
               ))}
             </Panel>
           ) : (
-            <div style={{ padding: 'var(--space-5)', border: '1px dashed var(--e-line)', borderRadius: 'var(--radius-lg)', textAlign: 'center', fontSize: 11, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>No athletes assigned yet</div>
+            <div style={{ padding: 'var(--space-5)', border: '1px dashed var(--e-line)', borderRadius: 'var(--radius-lg)', textAlign: 'center', fontSize: 11, color: 'var(--e-mute)' }}>No Athletes Assigned Yet</div>
           )}
         </div>
         {assigned ? <div style={{ padding: '0 var(--space-4) var(--space-5)' }}><Toast>Assigned to 2 athletes.</Toast></div> : null}
@@ -145,7 +145,7 @@ function NewCardSheet({ onClose }) {
     <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', background: 'rgba(0,0,0,.6)' }} onClick={onClose}>
       <div onClick={(e) => e.stopPropagation()} style={{ background: 'var(--e-panel)', borderTop: '1px solid var(--e-line)', borderRadius: 'var(--radius-lg) var(--radius-lg) 0 0', padding: 'var(--space-4)', display: 'flex', flexDirection: 'column', gap: 'var(--space-4)', maxHeight: '82%', overflowY: 'auto' }}>
         <div style={{ display: 'flex', alignItems: 'center' }}>
-          <span style={{ flex: 1, fontFamily: 'var(--font-display)', fontSize: 24, fontWeight: 700, textTransform: 'uppercase', color: 'var(--e-ink)' }}>New baseball card</span>
+          <span style={{ flex: 1, fontFamily: 'var(--font-display)', fontSize: 24, fontWeight: 700, color: 'var(--e-ink)' }}>New Baseball Card</span>
           <Button variant="ghost" onDark={dark} size="sm" onClick={onClose} style={{ padding: 0 }}>Done</Button>
         </div>
         <Field onDark={dark} label="Name" htmlFor="cn"><Input id="cn" onDark={dark} value={name} onChange={(e) => setName(e.target.value)} placeholder="Capture card name" /></Field>

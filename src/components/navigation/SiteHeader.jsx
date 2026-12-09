@@ -16,7 +16,7 @@ export function SiteHeader({ items = [], active, onNavigate, ctaLabel = 'Contact
           <a key={label} href="#" onClick={(e) => { e.preventDefault(); if (onNavigate) onNavigate(label); }}
             style={{
               fontFamily: 'var(--font-body)', fontSize: 'var(--size-eyebrow)', fontWeight: 'var(--weight-bold)',
-              letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase', textDecoration: 'none',
+              letterSpacing: 'var(--tracking-eyebrow)', textDecoration: 'none',
               color: active === label ? 'var(--rg-accent)' : 'var(--rg-white)',
               paddingBottom: 2, borderBottom: '2px solid ' + (active === label ? 'var(--rg-accent)' : 'transparent'),
             }}>{label}</a>

@@ -209,7 +209,7 @@ export declare function EmptyState(props: EmptyStateProps): JSX.Element;
 export interface ProgressBarProps extends React.HTMLAttributes<HTMLDivElement> {
   value?: number;
   max?: number;
-  /** Uppercase caption above the bar; the value/max pair renders on the right. */
+  /** Title Case caption above the bar; the value/max pair renders on the right. */
   label?: string;
   onDark?: boolean;
   /** Bar height in px. Default 6. */
@@ -249,7 +249,7 @@ export declare function ProductTile(props: ProductTileProps): JSX.Element;
  * @startingPoint section="Patterns" subtitle="Section headings, product tiles, testimonials" viewport="700x340"
  */
 export interface SectionHeadingProps extends React.HTMLAttributes<HTMLDivElement> {
-  /** Accent uppercase kicker. */
+  /** Accent Title Case kicker. */
   eyebrow?: string;
   title?: string;
   /** One supporting sentence, muted. */
@@ -265,7 +265,7 @@ export declare function SectionHeading(props: SectionHeadingProps): JSX.Element;
 export interface StatTileProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Big condensed number or ratio. Use only real, in-product counts. */
   value?: React.ReactNode;
-  /** Uppercase caption. */
+  /** Title Case caption. */
   label?: string;
   tone?: 'light' | 'alt' | 'dark';
 }
@@ -300,7 +300,7 @@ export interface ScoreScaleProps extends React.HTMLAttributes<HTMLDivElement> {
   onChange?: (score: number) => void;
   size?: 'sm' | 'md' | 'lg';
   readOnly?: boolean;
-  /** Drill name, uppercase caption above the row. */
+  /** Drill name, Title Case caption above the row. */
   label?: string;
   onDark?: boolean;
 }
@@ -335,10 +335,10 @@ export interface ActionGroupProps extends React.HTMLAttributes<HTMLDivElement> {
 export declare function ActionGroup(props: ActionGroupProps): JSX.Element;
 
 /**
- * A labeled section: an uppercase section header above one white card with a 1px gray hairline.
+ * A labeled section: a Title Case section header above one white card with a 1px gray hairline.
  */
 export interface SectionCardProps extends React.HTMLAttributes<HTMLElement> {
-  /** Section header text, set uppercase in ink (white on dark). Never mute, never accent. */
+  /** Section header text, set in Title Case in ink (white on dark). Never mute, never accent. */
   label?: string;
   /** Set on black chrome: dark card, dark hairline and white label. */
   onDark?: boolean;

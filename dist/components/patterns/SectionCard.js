@@ -1,7 +1,7 @@
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 import React from 'react';
 
-// A labeled section: an uppercase section header (ink on light, white on dark) above one white card.
+// A labeled section: a Title Case section header (ink on light, white on dark) above one white card.
 // Stack sections in a column with `gap: var(--section-gap)`; the header sits `--section-label-gap` above its card.
 // The card has a 1px gray hairline: `border-section` on light, `border-dark` on dark (Steve, 2026-12-01).
 // No dashed boxes, no accent borders, no label set into the border line.

@@ -34,7 +34,6 @@ export function Tabs({
         fontSize: 'var(--size-body-sm)',
         fontWeight: 'var(--weight-bold)',
         letterSpacing: 'var(--tracking-eyebrow)',
-        textTransform: 'uppercase',
         color: on ? onDark ? 'var(--rg-white)' : 'var(--rg-ink)' : onDark ? 'var(--rg-dark-mute)' : 'var(--text-muted)',
         borderBottom: '2px solid ' + (on ? 'var(--rg-accent)' : 'transparent'),
         marginBottom: -1,

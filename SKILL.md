@@ -12,6 +12,7 @@ Then use what you need:
 - `docs/ui-kits/<product>/`: screen references per product. Their styling is ground truth; their screen structure is a proposal to check against the shipped product. Run `npm run build` once so `docs/ui-kits/ds-bundle.js` exists, then open a kit's `index.html`.
 - `docs/guidelines/`: one HTML card per foundation (color, type, spacing, radius, elevation, motion, brand marks).
 - `tokens/tokens.json`: every token value. In code, import `@risegame/design-system/styles.css` instead of copying values.
+- Copy rule (Steve, 2026-12-09): Title Case throughout, including nav, tabs, eyebrows, section labels, badges, tags and buttons. Sentence case for body copy, messages and descriptions. Never all caps and no `text-transform: uppercase`.
 - `assets/`: the logos (`assets/logos/`) and the QR code (`assets/qr/`). Never redraw the mark.
 
 If creating visual artifacts (slides, mocks, throwaway prototypes, etc), copy assets out and create static HTML files for the user to view. If working on production code, install `@risegame/design-system` and use its components and styles.

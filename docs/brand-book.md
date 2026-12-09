@@ -67,9 +67,9 @@ never salesy, never corporate.
   RiseGame."* *"Empower Youth Sports with RiseGame."*
 - Second person for the reader ("your league", "your athlete"); first-person plural for RiseGame
   ("our team", "we recognize"). Never "I".
-- **Title Case for marketing headlines** (as the live site does), sentence case for product-UI
-  headings and labels, **UPPERCASE only** for nav, eyebrows, badges and tags. One exception: the
-  Won, Lost and Tied result badges on My games are title case words, not caps (Steve, 2026-12-07).
+- **Title Case throughout** (Steve, 2026-12-09): marketing headlines, nav and tab labels, eyebrows,
+  section labels, badges, tags and buttons. Sentence case for body copy, messages and descriptions.
+  Nothing is set in all caps and no style applies `text-transform: uppercase`.
 - Say **evaluation scores**, not bare "scores".
 - Name in type: **RiseGame**, one word, R and G capitalized.
 - **No emoji.** Anywhere.
@@ -101,7 +101,7 @@ button color. Retired / forbidden greens: HubSpot `#00FF03`, social `#7ED957`, s
 
 **Type.** Barlow Condensed 700 for every headline (line-height 1.02 to 1.08, no extra tracking);
 Roboto for body, UI and buttons: 400 body, 500 links and buttons, 700 for nav, eyebrows, badges
-and tags at 12px uppercase with 0.1em tracking. Two families, never a third. Fallbacks: Arial,
+and tags at 12px in Title Case with no extra tracking. Two families, never a third. Fallbacks: Arial,
 then system sans. Paper gets its own scale in pt (`print-h1` 20pt down to `print-h4` 10pt, body
 8pt, small 7.5pt, labels 7pt), used only for printed pages such as the game report and never on
 screens. Printed body text never goes below 8pt.
@@ -194,13 +194,13 @@ Nothing else gets green: not headlines, eyebrows, links, icons, card borders (se
 - *Text link* is white or ink, weight 500, underlined. Use it for escapes and switches ("Switch", "See coach tools"). Links turn accent on hover only.
 - Never add a second action color. If two buttons look equally important, demote one; don't recolor it.
 
-**Button anatomy.** Labels are Roboto 500, sentence case and centered, with no trailing arrow on a primary. In the RiseGame app the primary label is Roboto 700 and the secondary outline is 1.5px, on the 12px app radius (the approved comps, 2026-12-07). On a phone, stack the primary and secondary full width with the primary on top. On a tablet or wider, put them side by side as equal halves, or at natural width on a page, primary first. `ActionGroup` does this for you: `layout="stack"` on phones, `"row"` on tablets.
+**Button anatomy.** Labels are Roboto 500, Title Case and centered, with no trailing arrow on a primary. In the RiseGame app the primary label is Roboto 700 and the secondary outline is 1.5px, on the 12px app radius (the approved comps, 2026-12-07). On a phone, stack the primary and secondary full width with the primary on top. On a tablet or wider, put them side by side as equal halves, or at natural width on a page, primary first. `ActionGroup` does this for you: `layout="stack"` on phones, `"row"` on tablets.
 
-**Type carries the hierarchy, not color.** The headline is all `text-inverse` (white) on dark or `text-heading` on light; never color part of it. Eyebrows are uppercase `text-inverse-muted` / `text-muted`, never accent. Supporting copy is muted body text. Size steps do the ranking: display or h1 for the screen's question, Roboto 500 at 16px for row titles, 14px muted for meta lines.
+**Type carries the hierarchy, not color.** The headline is all `text-inverse` (white) on dark or `text-heading` on light; never color part of it. Eyebrows are Title Case `text-inverse-muted` / `text-muted`, never accent. Supporting copy is muted body text. Size steps do the ranking: display or h1 for the screen's question, Roboto 500 at 16px for row titles, 14px muted for meta lines.
 
 **Lists of tools and items.** Use `ToolList` with `ToolRow` children: one card holding rows, not a grid of separate boxes. Every second row takes the row tint (`surface-row-alt` paper on light, `surface-dark-row-alt` `#242424` on dark); the first row stays on the card fill. Each row has a 40px tile (`rg-paper` on light, `rg-dark-surface-3` on dark; 12px radius in the RiseGame app) with a 22px outline icon in ink (white on dark), a title and a muted meta line, then a labeled `secondary` small button on the right. Don't use icon-only buttons for actions that lack a universal glyph. If a row has no button, the whole row is the tap target and ends in a muted `chevron-right`.
 
-**Sections.** Use `SectionCard`: an uppercase section header above one white card on the paper page (a dark card on dark). The header is ink `#161616` on light and white on dark, never mute, never accent, set in `section-label` (13px, one step above the 12px eyebrow). Sections are 32px apart (`section-gap`) and the header sits 10px above its card (`section-label-gap`), so there is always more space above a header than below it. Cards carry 16px of padding (`card-pad`). Each section card has a 1px gray hairline: `border-section` (#D6D6D6) on light, `border-dark` (#2E2E2E) on dark. In a list card, every second row takes the row tint: `surface-row-alt` paper on light, `surface-dark-row-alt` `#242424` on dark. Steve ruled on 2026-12-01 that the hairline replaces the 1px accent outline of option C (Aaron, 2026-11-27): there was too much green on the screen. The label sits above the card, never set into the top border. No dashed boxes, no accent borders. In the RiseGame app the card takes the 16px app radius (`radius-app-card`); printed cards keep 8px.
+**Sections.** Use `SectionCard`: a Title Case section header above one white card on the paper page (a dark card on dark). The header is ink `#161616` on light and white on dark, never mute, never accent, set in `section-label` (13px, one step above the 12px eyebrow). Sections are 32px apart (`section-gap`) and the header sits 10px above its card (`section-label-gap`), so there is always more space above a header than below it. Cards carry 16px of padding (`card-pad`). Each section card has a 1px gray hairline: `border-section` (#D6D6D6) on light, `border-dark` (#2E2E2E) on dark. In a list card, every second row takes the row tint: `surface-row-alt` paper on light, `surface-dark-row-alt` `#242424` on dark. Steve ruled on 2026-12-01 that the hairline replaces the 1px accent outline of option C (Aaron, 2026-11-27): there was too much green on the screen. The label sits above the card, never set into the top border. No dashed boxes, no accent borders. In the RiseGame app the card takes the 16px app radius (`radius-app-card`); printed cards keep 8px.
 
 **Trend lines.** A green (`rg-accent`) line with a faint, flat green fill under it. The fill is one solid color at low opacity, never a gradient. Use it on season cards, Capture metric tiles and locked reports, where the free plan shows the trend as a preview of what upgrading unlocks. The line stays green on light too, where it is 1.3:1 on white, under the 3:1 minimum for graphics. Kept as decided; label the latest value in text so the line is never the only carrier of the number.
 
@@ -217,7 +217,7 @@ Nothing else gets green: not headlines, eyebrows, links, icons, card borders (se
 - Tied: `result-tie` bar (`rg-mute` on light, `rg-dark-mute` on dark); the badge sits on `rg-line` with a black label (`rg-dark-surface` with a white label on dark).
 - A game still going, set up or suspended gets a `border-default` bar and its state word in muted 12px bold where the badge goes, with no fill.
 
-The badge is a title case word (Won, Lost, Tied), Roboto 700 at 12px, 6px radius, 4px by 8px padding. The word carries the result, never the color alone. The reds go nowhere else: not on other screens, errors, destructive actions or closed states, which keep the normal palette.
+The badge is a Title Case word (Won, Lost, Tied), Roboto 700 at 12px, 6px radius, 4px by 8px padding. The word carries the result, never the color alone. The reds go nowhere else: not on other screens, errors, destructive actions or closed states, which keep the normal palette.
 
 The row card: 16px radius, 1px `border-default` hairline, white (`surface-card`) fill, at least 84px tall, 8px between cards. Inside, 18px from the left edge, a 46 by 54px date chip with the 10px inner radius (`rg-line` fill on light, `rg-dark-surface` on dark) holds the weekday (12px, ink on light, muted on dark) over the day number (Barlow Condensed 700, 24px). Then the opponent ("vs Owls", Roboto 700 16px) over the muted 14px player line, the score (Barlow Condensed 700, 28px) over the badge, and the "..." icon button. The whole card opens the game. The game in progress sits above the months as its own card with the card shadow and a GAME IN PROGRESS eyebrow.
 
@@ -227,7 +227,7 @@ The Tracker home redesign (Nov 2026) is the worked example of these rules, in ph
 
 Decisions for the RiseGame app (Flutter, iOS, Android and web) from the 2026-12-07 call with Aaron and Kaycee and the approved app polish comps. Aaron approved every comp except the Safe and Out figures. The shipped app is the reference for values.
 
-**Tabs.** A parent sees Tracker, Reports, Capture, Account, in that order (`clipboard-list`, `file-chart-column`, `gauge`, `user-round`). Reports opens My games. A coach sees Tracker, Capture, Team, Account. Labels stay uppercase in the bar, as Tab bars and nav describes.
+**Tabs.** A parent sees Tracker, Reports, Capture, Account, in that order (`clipboard-list`, `file-chart-column`, `gauge`, `user-round`). Reports opens My games. A coach sees Tracker, Capture, Team, Account. Labels are Title Case in the bar, as Tab bars and nav describes.
 
 **Tracker home.** The athlete picker is a dropdown card under the header: the picked athlete's number in a square, the name, the sport as a muted line and a chevron. It opens the other athletes as a list over the screen. Adding an athlete lives under Account (the Athletes screen); the dropdown also ends with Add an athlete, and with no athletes the card itself is Add an athlete. Below it the sport buttons sit in one row of equal-width option tiles, each with its sport icon over the name; the picked one has the 2px accent border, never a fill. Tools opens from a stopwatch icon (`timer`), not a wrench.
 

@@ -14,7 +14,7 @@ function AthleteRow({ a, onOpen }) {
       }}>{a.initials}</span>
       <span style={{ display: 'flex', flexDirection: 'column', gap: 3, minWidth: 0 }}>
         <span style={{ fontFamily: 'var(--font-display)', fontSize: 19, fontWeight: 700, lineHeight: 1.05 }}>{a.name}</span>
-        <span style={{ fontSize: 10, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--e-mute)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{a.sports.join(' · ')}</span>
+        <span style={{ fontSize: 10, fontWeight: 700, color: 'var(--e-mute)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{a.sports.join(' · ')}</span>
         <span style={{ display: 'flex', gap: 'var(--space-3)', fontSize: 11, color: 'var(--e-ink)' }}>
           <span><b style={{ fontFamily: 'var(--font-display)', fontSize: 14 }}>{a.week.workouts}/{a.week.assigned}</b> <span style={{ color: 'var(--e-mute)' }}>workouts</span></span>
           <span><b style={{ fontFamily: 'var(--font-display)', fontSize: 14 }}>{a.week.attendance}%</b> <span style={{ color: 'var(--e-mute)' }}>attendance</span></span>
@@ -34,7 +34,7 @@ function ParentHome({ role, onRole, onOpen }) {
       <TopBar title="Elevate" sub="Warren family" right={<RoleToggle value={role} onChange={onRole} />} />
       <Scroll>
         <div style={{ padding: 'var(--space-5) var(--space-4) var(--space-4)' }}>
-          <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--e-accent-fg)' }}>This week</div>
+          <div style={{ fontSize: 10, fontWeight: 700, color: 'var(--e-accent-fg)' }}>This week</div>
           <h2 style={{ margin: '6px 0 0', fontFamily: 'var(--font-display)', fontSize: 34, lineHeight: 1.02, color: 'var(--e-ink)', textWrap: 'balance' }}>
             {totalDue} workout{totalDue === 1 ? '' : 's'} still open across 2 athletes.
           </h2>
@@ -43,7 +43,7 @@ function ParentHome({ role, onRole, onOpen }) {
         <GroupLabel onAdd={() => {}}>Your athletes</GroupLabel>
         <Panel style={{ marginBottom: 'var(--space-5)' }}>
           {d.athletes.map((a) => <AthleteRow key={a.id} a={a} onOpen={onOpen} />)}
-          <button style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, width: '100%', minHeight: 46, background: 'transparent', border: 0, color: 'var(--e-accent-fg)', cursor: 'pointer', fontFamily: 'var(--font-body)', fontSize: 12, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase' }}>
+          <button style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, width: '100%', minHeight: 46, background: 'transparent', border: 0, color: 'var(--e-accent-fg)', cursor: 'pointer', fontFamily: 'var(--font-body)', fontSize: 12, fontWeight: 700, }}>
             <Icon name="plus" size={15} />Add another athlete
           </button>
         </Panel>

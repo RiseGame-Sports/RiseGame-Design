@@ -12,5 +12,5 @@ Notes
 - A count badge on a tab (for example families waiting) is neutral: ink number on light (white on dark), mute or hairline border, never accent. Tabs are 56px tall, above the 44px tap minimum.
 - `lines: ['Players &', 'Teams']` on an item splits its label over two lines. `label` stays the accessible name source and the fallback.
 - `buttonProps` on an item spreads onto that tab's button (for `data-*` hooks, `aria-label`, `id`). The component's own `type`, `onClick` and `aria-current` win.
-- The RiseGame app's parent tabs are Tracker, Reports, Capture, Account (`clipboard-list`, `file-chart-column`, `gauge`, `user-round`), with Reports opening My games; a coach's are Tracker, Capture, Team, Account (Steve, 2026-12-07). Labels stay uppercase.
+- The RiseGame app's parent tabs are Tracker, Reports, Capture, Account (`clipboard-list`, `file-chart-column`, `gauge`, `user-round`), with Reports opening My games; a coach's are Tracker, Capture, Team, Account (Steve, 2026-12-07). Labels are Title Case.
 - `compact` puts the icon beside the label: tabs are a 44px row with a 6px gap, for screens that cannot spare 56px.

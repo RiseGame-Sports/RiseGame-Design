@@ -4,7 +4,7 @@
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
 <script src="../ds-bundle.js"></script>
-<style>body{margin:0;background:var(--surface-chrome);font-family:var(--font-body)}.wrap{display:flex;gap:32px;padding:32px;align-items:flex-start;overflow-x:auto}.col{flex:0 0 402px;min-width:0;display:flex;flex-direction:column;gap:12px}.hd{display:flex;flex-direction:column;gap:4px}.hd b{font-family:var(--font-display);font-size:24px;font-weight:700;text-transform:uppercase;line-height:1.05}.hd span{font-size:12px;line-height:1.5;color:var(--text-muted)}.dev{width:402px;height:800px;background:#000;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-raised)}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}</style></head>
+<style>body{margin:0;background:var(--surface-chrome);font-family:var(--font-body)}.wrap{display:flex;gap:32px;padding:32px;align-items:flex-start;overflow-x:auto}.col{flex:0 0 402px;min-width:0;display:flex;flex-direction:column;gap:12px}.hd{display:flex;flex-direction:column;gap:4px}.hd b{font-family:var(--font-display);font-size:24px;font-weight:700;line-height:1.05}.hd span{font-size:12px;line-height:1.5;color:var(--text-muted)}.dev{width:402px;height:800px;background:#000;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-raised)}.eyebrow{font-size:10px;font-weight:700;}</style></head>
 <body><div id="root"></div>
 <script src="data.js"></script>
 <script type="text/babel" src="shell.jsx"></script>
@@ -25,7 +25,7 @@ function Chrome({ children }) {
   return (
     <div style={{display:'flex',alignItems:'center',gap:10,padding:'14px 16px',borderBottom:'1px solid var(--rg-dark-line)'}}>
       <Logo variant="r" onDark height={24} assetBase="../../../assets/logos/" />
-      <span style={{fontFamily:'var(--font-display)',fontSize:19,fontWeight:700,textTransform:'uppercase',color:'#fff',flex:1}}>Elevate</span>
+      <span style={{fontFamily:'var(--font-display)',fontSize:19,fontWeight:700,color:'#fff',flex:1}}>Elevate</span>
       {children}
     </div>
   );
@@ -43,14 +43,14 @@ function TypeLed() {
           <div className="eyebrow" style={{color:'var(--rg-accent)'}}>Week of Sep 1</div>
           <div style={{display:'flex',alignItems:'flex-start',gap:8,marginTop:10}}>
             <span style={{fontFamily:'var(--font-display)',fontSize:120,fontWeight:700,lineHeight:.82,letterSpacing:'-.02em'}}>2</span>
-            <span style={{fontFamily:'var(--font-display)',fontSize:30,fontWeight:700,lineHeight:1.05,textTransform:'uppercase',paddingTop:8}}>workouts<br/>still open</span>
+            <span style={{fontFamily:'var(--font-display)',fontSize:30,fontWeight:700,lineHeight:1.05,paddingTop:8}}>Workouts<br/>Still Open</span>
           </div>
         </div>
         {A.map((a,i)=>(
           <div key={a.id} style={{padding:'20px 16px',borderTop:'1px solid var(--rg-dark-line)'}}>
             <div style={{display:'flex',alignItems:'baseline',gap:8}}>
-              <span style={{fontFamily:'var(--font-display)',fontSize:34,fontWeight:700,lineHeight:1,textTransform:'uppercase'}}>{a.name.split(' ')[0]}</span>
-              <span style={{fontFamily:'var(--font-display)',fontSize:34,fontWeight:700,lineHeight:1,textTransform:'uppercase',color:'var(--rg-dark-mute)'}}>{a.name.split(' ')[1]}</span>
+              <span style={{fontFamily:'var(--font-display)',fontSize:34,fontWeight:700,lineHeight:1}}>{a.name.split(' ')[0]}</span>
+              <span style={{fontFamily:'var(--font-display)',fontSize:34,fontWeight:700,lineHeight:1,color:'var(--rg-dark-mute)'}}>{a.name.split(' ')[1]}</span>
               <Icon name="chevron-right" size={20} style={{marginLeft:'auto',color:'var(--rg-dark-mute)'}} />
             </div>
             <div className="eyebrow" style={{color:'var(--rg-dark-mute)',marginTop:6}}>{a.sports.join(' · ')}</div>
@@ -149,7 +149,7 @@ function AccentBlock() {
       <div style={{flex:1,overflowY:'auto',color:'#fff'}}>
         <div style={{background:'var(--rg-accent)',color:'#000',padding:'22px 18px 18px'}}>
           <div className="eyebrow">Due today</div>
-          <div style={{fontFamily:'var(--font-display)',fontSize:44,fontWeight:700,lineHeight:1.0,textTransform:'uppercase',marginTop:8}}>Thursday Legs</div>
+          <div style={{fontFamily:'var(--font-display)',fontSize:44,fontWeight:700,lineHeight:1.0,marginTop:8}}>Thursday Legs</div>
           <div style={{fontSize:13,fontWeight:500,marginTop:6}}>Jameson · Strength &amp; Conditioning · 20 pts</div>
           <div style={{display:'flex',gap:8,marginTop:16}}>
             <span style={{display:'inline-flex',alignItems:'center',gap:8,height:44,padding:'0 18px',background:'#000',color:'var(--rg-accent)',borderRadius:2,fontSize:15,fontWeight:500}}>Open workout<Icon name="chevron-right" size={17} /></span>

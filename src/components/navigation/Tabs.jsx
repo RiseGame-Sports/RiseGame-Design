@@ -15,7 +15,7 @@ export function Tabs({ items = [], value, onChange, onDark = false, style, ...re
             style={{
               background: 'none', border: 0, padding: '0 0 var(--space-3)', cursor: 'pointer',
               fontFamily: 'var(--font-body)', fontSize: 'var(--size-body-sm)', fontWeight: 'var(--weight-bold)',
-              letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase',
+              letterSpacing: 'var(--tracking-eyebrow)',
               color: on ? (onDark ? 'var(--rg-white)' : 'var(--rg-ink)') : (onDark ? 'var(--rg-dark-mute)' : 'var(--text-muted)'),
               borderBottom: '2px solid ' + (on ? 'var(--rg-accent)' : 'transparent'),
               marginBottom: -1, transition: 'var(--transition-control)',

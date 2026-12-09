@@ -25,7 +25,6 @@ export function ScoreScale({
       fontSize: 'var(--size-caption)',
       fontWeight: 'var(--weight-bold)',
       letterSpacing: 'var(--tracking-eyebrow)',
-      textTransform: 'uppercase',
       color: onDark ? 'var(--rg-dark-mute)' : 'var(--text-muted)'
     }
   }, label) : null, /*#__PURE__*/React.createElement("div", {

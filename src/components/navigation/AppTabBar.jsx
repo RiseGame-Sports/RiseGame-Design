@@ -30,7 +30,7 @@ export function AppTabBar({ items = [], value, onChange, compact = false, onDark
             <Icon name={item.icon} size={22} />
             <span style={{
               fontFamily: 'var(--font-body)', fontSize: 10, fontWeight: 'var(--weight-bold)',
-              letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase',
+              letterSpacing: 'var(--tracking-eyebrow)',
             }}>{item.lines ? <>{item.lines[0]}<br />{item.lines[1]}</> : item.label}</span>
           </button>
         );

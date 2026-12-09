@@ -31,7 +31,7 @@ function TopBar({ title, onBack, right, sub }) {
     <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)', padding: '52px var(--space-3) var(--space-3)', borderBottom: '1px solid var(--e-line)' }}>
       {onBack ? <IconButton icon="chevron-left" label="Back" onDark={dark} size="sm" onClick={onBack} /> : <Logo variant="r" onDark={dark} height={26} assetBase="../../../assets/logos/" style={{ marginLeft: 8, marginRight: 4 }} />}
       <div style={{ flex: 1, minWidth: 0 }}>
-        <div style={{ fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 700, lineHeight: 1.05, textTransform: 'uppercase', letterSpacing: '.01em' }}>{title}</div>
+        <div style={{ fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 700, lineHeight: 1.05, }}>{title}</div>
         {sub ? <div style={{ fontSize: 11, color: 'var(--e-mute)' }}>{sub}</div> : null}
       </div>
       {right}
@@ -48,7 +48,7 @@ function RoleToggle({ value, onChange }) {
           background: value === r ? 'var(--rg-accent)' : 'transparent',
           color: value === r ? 'var(--rg-black)' : 'var(--e-mute)',
           fontFamily: 'var(--font-body)', fontSize: 11, fontWeight: 700,
-          letterSpacing: 'var(--tracking-eyebrow)', textTransform: 'uppercase',
+          
           transition: 'var(--transition-control)',
         }}>{r}</button>
       ))}
@@ -60,7 +60,7 @@ function GroupLabel({ children, onAdd }) {
   const dark = useDark();
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', padding: '0 var(--space-4)', marginBottom: 'var(--space-2)' }}>
-      <span style={{ flex: 1, fontSize: 10, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--e-mute)' }}>{children}</span>
+      <span style={{ flex: 1, fontSize: 10, fontWeight: 700, color: 'var(--e-mute)' }}>{children}</span>
       {onAdd ? <IconButton icon="plus" label="Add" size="sm" onDark={dark} onClick={onAdd} /> : null}
     </div>
   );
@@ -100,7 +100,7 @@ function TrendChart({ entries, height = 150 }) {
       {pts.map((p, i) => (
         <span key={i} style={{ position: 'absolute', left: 'calc(var(--space-4) + ' + (p[0] / w * 100) + '% - ' + (p[0] / w * 32) + 'px)', top: 'calc(var(--space-4) + ' + p[1] + 'px)', width: 6, height: 6, marginLeft: -3, marginTop: -3, borderRadius: 999, background: 'var(--rg-accent)' }} />
       ))}
-      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--e-mute)', letterSpacing: '.08em', textTransform: 'uppercase' }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--e-mute)', }}>
         <span>{entries[0].date}</span><span>{entries[entries.length - 1].date}</span>
       </div>
     </div>
