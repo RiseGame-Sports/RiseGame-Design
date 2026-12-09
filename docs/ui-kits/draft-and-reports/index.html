@@ -15,7 +15,7 @@ function App(){
   const [view,setView]=React.useState('draft');
   return (<div>
     <div style={{display:'flex',justifyContent:'center',padding:'var(--space-3)',background:'var(--rg-white)',borderBottom:'1px solid var(--border-default)'}}>
-      <Tabs items={[{value:'draft',label:'Draft board'},{value:'report',label:'Player report'}]} value={view} onChange={setView} style={{border:0}} />
+      <Tabs items={[{value:'draft',label:'Draft Board'},{value:'report',label:'Player Report'}]} value={view} onChange={setView} style={{border:0}} />
     </div>
     {view==='draft'?<DraftBoard/>:<PlayerReport/>}
   </div>);

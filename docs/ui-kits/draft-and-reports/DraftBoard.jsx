@@ -24,7 +24,7 @@ function DraftBoard() {
         <span style={{ paddingLeft: 'var(--space-4)', borderLeft: '1px solid var(--border-dark)', fontSize: 'var(--size-body-sm)', color: 'var(--rg-dark-mute)' }}>Draft · {d.league}</span>
         <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: 'var(--space-4)' }}>
           <span className="rg-eyebrow" style={{ color: 'var(--rg-dark-mute)' }}>Round {Math.floor(pickIndex / d.teams.length) + 1} · Pick {pickIndex + 1}</span>
-          <Badge tone="accent" icon="clock">{onClock} on the clock</Badge>
+          <Badge tone="accent" icon="clock">{onClock} on the Clock</Badge>
         </div>
       </header>
 
@@ -32,8 +32,8 @@ function DraftBoard() {
         <Card padding="0" style={{ overflow: 'hidden' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)', padding: 'var(--space-4)', borderBottom: '1px solid var(--border-default)' }}>
             <span style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--size-h4)', fontWeight: 700, flex: 1 }}>Available athletes</span>
-            <Tag selected>By score</Tag>
-            <Tag>By age</Tag>
+            <Tag selected>By Score</Tag>
+            <Tag>By Age</Tag>
           </div>
           {pool.length ? pool.map((p) => (
             <PlayerRow key={p.number} number={p.number} name={p.name} meta={'Age ' + p.age} score={p.avg}
@@ -72,7 +72,7 @@ function DraftBoard() {
           {toast ? <Toast onClose={() => setToast('')}>{toast}</Toast> : null}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 'var(--space-3)' }}>
             <StatTile value={pool.length} label="Available" />
-            <StatTile tone="dark" value={pickIndex} label="Picks made" />
+            <StatTile tone="dark" value={pickIndex} label="Picks Made" />
           </div>
           {d.teams.map((t) => (
             <Card key={t} padding="var(--space-4)" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-2)', borderColor: t === onClock ? 'var(--rg-accent)' : undefined, borderWidth: t === onClock ? 2 : 1 }}>

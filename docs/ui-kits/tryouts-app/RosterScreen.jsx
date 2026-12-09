@@ -20,7 +20,7 @@ function RosterScreen({ players, onPick }) {
           <Badge tone="dark" style={{ marginLeft: 'auto' }}>{players.length} players</Badge>
         </div>
         <Input onDark size="sm" icon="search" placeholder="Find a player or number" />
-        <ProgressBar onDark label="Players scored" value={scored} max={players.length} />
+        <ProgressBar onDark label="Players Scored" value={scored} max={players.length} />
       </div>
       <div style={{ flex: 1, overflowY: 'auto' }}>
         {players.map((p) => {

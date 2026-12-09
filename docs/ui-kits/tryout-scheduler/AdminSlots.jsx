@@ -29,13 +29,13 @@ function AdminSlots() {
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(160px,1fr))', gap: 'var(--space-3)' }}>
-          <StatTile value={taken + '/' + total} label="Spots filled" />
-          <StatTile value={data.slots.length} label="Time slots" />
+          <StatTile value={taken + '/' + total} label="Spots Filled" />
+          <StatTile value={data.slots.length} label="Time Slots" />
           <StatTile value={data.divisions.length} label="Divisions" />
-          <StatTile tone="dark" value={open ? 'Open' : 'Closed'} label="Signup status" />
+          <StatTile tone="dark" value={open ? 'Open' : 'Closed'} label="Signup Status" />
         </div>
 
-        <Tabs items={[{ value: 'slots', label: 'Time slots' }, { value: 'players', label: 'Registered players' }, { value: 'settings', label: 'Settings' }]} value={tab} onChange={setTab} />
+        <Tabs items={[{ value: 'slots', label: 'Time Slots' }, { value: 'players', label: 'Registered Players' }, { value: 'settings', label: 'Settings' }]} value={tab} onChange={setTab} />
 
         {tab === 'slots' ? (
           <Card padding="0" style={{ overflow: 'hidden' }}>

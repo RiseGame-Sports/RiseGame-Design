@@ -8,8 +8,8 @@ function Photo({ label, height = 320, ratio, style }) {
       display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', ...style,
     }}>
       <span style={{
-        fontFamily: 'var(--font-body)', fontSize: 11, fontWeight: 700, letterSpacing: '.1em',
-       , color: '#8a8a8a', textAlign: 'center', padding: '0 16px',
+        fontFamily: 'var(--font-body)', fontSize: 11, fontWeight: 700,
+        color: '#8a8a8a', textAlign: 'center', padding: '0 16px',
       }}>{label}</span>
     </div>
   );

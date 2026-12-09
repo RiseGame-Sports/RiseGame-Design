@@ -52,7 +52,7 @@ function AssignmentsTab({ athlete, onOpenWorkout }) {
   return (
     <div style={{ padding: '0 0 var(--space-6)' }}>
       <div style={{ padding: 'var(--space-4)' }}>
-        <ProgressBar onDark={dark} label="Assignments complete" value={done} max={athlete.assignments.length} />
+        <ProgressBar onDark={dark} label="Assignments Complete" value={done} max={athlete.assignments.length} />
       </div>
       <GroupLabel>This week</GroupLabel>
       <Panel style={{ marginBottom: 'var(--space-5)' }}>

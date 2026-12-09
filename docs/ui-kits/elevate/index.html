@@ -60,12 +60,12 @@ function App(){
   return (
     <div style={{display:'flex',flexDirection:'column',alignItems:'center',gap:16}}>
       <div style={{display:'flex',alignItems:'center',gap:10}}>
-        <span style={{fontFamily:'var(--font-body)',fontSize:10,fontWeight:700,letterSpacing:'.14em',color:'var(--text-muted)'}}>Chrome</span>
+        <span style={{fontFamily:'var(--font-body)',fontSize:10,fontWeight:700,color:'var(--text-muted)'}}>Chrome</span>
         <div style={{display:'flex',padding:2,background:'var(--rg-white)',border:'1px solid var(--border-default)',borderRadius:'var(--radius-md)'}}>
           {[['Dark',true],['Light',false]].map(([l,v])=>(
             <button key={l} onClick={()=>setDark(v)} style={{minWidth:70,height:28,border:0,borderRadius:2,cursor:'pointer',
               background:dark===v?'var(--rg-ink)':'transparent',color:dark===v?'var(--rg-white)':'var(--text-muted)',
-              fontFamily:'var(--font-body)',fontSize:11,fontWeight:700,letterSpacing:'.1em'}}>{l}</button>
+              fontFamily:'var(--font-body)',fontSize:11,fontWeight:700}}>{l}</button>
           ))}
         </div>
       </div>

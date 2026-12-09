@@ -15,7 +15,7 @@ function App(){
   const [view,setView]=React.useState('admin');
   return (<div>
     <div style={{display:'flex',justifyContent:'center',padding:'var(--space-3)',background:'var(--rg-white)',borderBottom:'1px solid var(--border-default)'}}>
-      <Tabs items={[{value:'admin',label:'League admin'},{value:'parent',label:'Parent signup'}]} value={view} onChange={setView} style={{border:0}} />
+      <Tabs items={[{value:'admin',label:'League Admin'},{value:'parent',label:'Parent Signup'}]} value={view} onChange={setView} style={{border:0}} />
     </div>
     {view==='admin'?<AdminSlots/>:<div style={{background:'var(--surface-page)',minHeight:700}}><ParentSignup/></div>}
   </div>);
