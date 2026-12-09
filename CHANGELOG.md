@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.0
+
+- App radii (Steve and Aaron, 2026-12-07, from the approved app polish comps): new tokens `radius-app-control` 12px (buttons, chips, option tiles, inputs, segmented tracks, toasts, icon buttons), `radius-app-card` 16px (cards, panels, dialogs), `radius-app-sheet` 20px (a sheet's top corners), `radius-app-inner` 10px (a segment in a track, the date chip), `radius-app-tag` 8px (team and number tags) and `radius-app-badge` 6px. Rounded corners on every RiseGame app screen; print, PDF and share images keep the web radii. Web tokens and the React components are unchanged.
+- My games results (Steve, with Aaron and Kaycee, 2026-12-07): new tokens `result-win` (accent), `result-loss` #B3261E, `result-loss-dark` #FF6B5B and `result-tie` (mute), from web Tracker. Each finished game is a card with a 6px result bar and a filled title case badge (Won, Lost, Tied). The loss red is the one allowed exception to "no urgency reds", scoped to My games rows; the bar is the one exception to "no colored left borders"; the title case badge is the one exception to uppercase badges. The brand book gets a **Results on My games** section with the row card spec (16px radius, date chip, score, badge).
+- Shared app controls (approved comps, 2026-12-07, as shipped): primary label in Roboto 700, secondary outline at 1.5px, chips on the white card fill with a 2px accent border and 700 label when picked, sheets with a 20px top radius, dialogs at 16px. Recorded in the new **The RiseGame app** section and in the `Button`, `Badge`, `Card`, `SectionCard`, `Dialog` and `Input` docs.
+- App decisions from the 2026-12-07 call with Aaron and Kaycee: parent tabs Tracker, Reports, Capture, Account (coach: Tracker, Capture, Team, Account); the athlete picker is a dropdown and adding an athlete lives under Account; sport icons on the sport buttons; a stopwatch (`timer`) icon for Tools, not a wrench; no light and dark toggle in the header (Screen colors sits on Account); fields and courts run full width in every sport.
+- Safe and Out show words only, no stick figures (Steve, 2026-12-07).
+- Iconography: two approved app exceptions to Lucide, web Tracker's sport icons (risegame-whiteboard `SportIcon.tsx`) and the comps' play icons (2026-12-07). `Icon` registers `timer`, `gauge` and `file-chart-column` for the app's Tools button and tabs.
+- **Where green goes** is one list again, with the share card and report chart marks (2026-12-02), the live field's ball line and dot (Steve, 2026-12-03) and the My games win bar and Won badge (Steve, 2026-12-07) in it. Section cards keep the gray hairline (Steve, 2026-12-01).
+- Guideline cards: the radius card shows the app radii and the semantic color card shows the result colors.
+- Brand book: **Lists of tools and items** now matches the 0.2.0 `ToolList` (one card on the theme's card fill, striped rows, paper tile on light) instead of the old dark-only card.
+
 ## 0.2.0
 
 - Print type scale (Steve, 2026-12-01): two new type groups for paper, "Print display" and "Print body". `print-h1` 20pt, `print-h2` 15pt, `print-h3` 12pt and `print-h4` 10pt in Barlow Condensed 700; `print-body` 8pt, `print-body-medium` 8pt, `print-small` 7.5pt and `print-label` 7pt uppercase with 0.1em tracking in Roboto. Print only, never on screens. Printed body text stays at 8pt or more.

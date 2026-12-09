@@ -231,6 +231,26 @@ export const tokens = {
     "usage": "Closed or full. Paired with a word."
    },
    {
+    "name": "result-win",
+    "value": "{rg-accent}",
+    "usage": "The RiseGame app's My games rows only: the 6px result bar and the filled Won badge (black label) for a win, on light and dark. Steve, 2026-12-07."
+   },
+   {
+    "name": "result-loss",
+    "value": "#b3261e",
+    "usage": "The RiseGame app's My games rows only, on light: the 6px result bar and the filled Lost badge (white label) for a loss. Web Tracker's loss red. The one allowed red in the system, a scoped exception to \"no urgency reds\" (Steve, 2026-12-07). Never on any other screen, state or control."
+   },
+   {
+    "name": "result-loss-dark",
+    "value": "#ff6b5b",
+    "usage": "`result-loss` on dark: the bar and the Lost badge (black label). Web Tracker's dark loss red. Same scope: My games rows only (Steve, 2026-12-07)."
+   },
+   {
+    "name": "result-tie",
+    "value": "{rg-mute}",
+    "usage": "The result bar for a tie on light (`rg-dark-mute` on dark). The Tied badge sits on `rg-line` with a black label on light, `rg-dark-surface` with a white label on dark. A game not finished gets a `border-default` bar and no badge."
+   },
+   {
     "name": "scrim-flat",
     "value": "rgba(0,0,0,.6)",
     "usage": "Modal backdrop behind `Dialog`."
@@ -588,6 +608,36 @@ export const tokens = {
     "usage": "Cards; equals `radius-lg`."
    },
    {
+    "name": "radius-app-control",
+    "value": "12px",
+    "usage": "RiseGame app: buttons, chips, option tiles, inputs, segmented tracks, toasts, icon buttons and small boxes such as the tool row tile. From the approved comps (Steve and Aaron, 2026-12-07). Web products keep `radius-sm` and `radius-md`."
+   },
+   {
+    "name": "radius-app-card",
+    "value": "16px",
+    "usage": "RiseGame app: cards and panels (section cards, My games rows, option cards, dialogs). Print, PDF and share images keep `radius-card` (8px)."
+   },
+   {
+    "name": "radius-app-sheet",
+    "value": "20px",
+    "usage": "RiseGame app: a bottom sheet's top corners."
+   },
+   {
+    "name": "radius-app-inner",
+    "value": "10px",
+    "usage": "RiseGame app: a segment inside a segmented track, and the My games date chip."
+   },
+   {
+    "name": "radius-app-tag",
+    "value": "8px",
+    "usage": "RiseGame app: team abbreviations and jersey number tags on the basketball and volleyball live screens."
+   },
+   {
+    "name": "radius-app-badge",
+    "value": "6px",
+    "usage": "RiseGame app: badges and the Won, Lost and Tied result badges."
+   },
+   {
     "name": "radius-full",
     "value": "999px",
     "usage": "Radio dots, avatars and score chips only."
@@ -848,6 +898,10 @@ export const cssVars = {
  "--status-open": "var(--rg-accent)",
  "--status-neutral": "var(--rg-mute)",
  "--status-closed": "var(--rg-ink)",
+ "--result-win": "var(--rg-accent)",
+ "--result-loss": "#b3261e",
+ "--result-loss-dark": "#ff6b5b",
+ "--result-tie": "var(--rg-mute)",
  "--scrim-flat": "rgba(0,0,0,.6)",
  "--space-1": "4px",
  "--space-2": "8px",
@@ -876,6 +930,12 @@ export const cssVars = {
  "--radius-md": "4px",
  "--radius-lg": "8px",
  "--radius-card": "8px",
+ "--radius-app-control": "12px",
+ "--radius-app-card": "16px",
+ "--radius-app-sheet": "20px",
+ "--radius-app-inner": "10px",
+ "--radius-app-tag": "8px",
+ "--radius-app-badge": "6px",
  "--radius-full": "999px",
  "--radius-email": "15px",
  "--shadow-none": "none",

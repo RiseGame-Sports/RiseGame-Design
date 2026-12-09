@@ -1,7 +1,7 @@
 // The icons the design system ships, keyed by Lucide slug. Each one is a named
 // import, so bundlers keep only these glyphs and nothing loads from the network.
 // Apps add their own glyphs with registerIcons.
-import { ArrowRight, Bell, CalendarDays, CalendarPlus, ChartNoAxesColumn, Check, ChevronDown, ChevronLeft, ChevronRight, ClipboardList, Clock, Copy, Download, Dumbbell, Ellipsis, FileText, Info, KeyRound, LayoutDashboard, LayoutGrid, Link, Mail, MapPin, Pencil, Phone, Plus, Rocket, Search, Settings, Shield, Trash2, TrendingUp, Upload, UserPlus, UserRound, Users, X } from 'lucide-react';
+import { ArrowRight, Bell, CalendarDays, CalendarPlus, ChartNoAxesColumn, Check, ChevronDown, ChevronLeft, ChevronRight, ClipboardList, Clock, Copy, Download, Dumbbell, Ellipsis, FileChartColumn, FileText, Gauge, Info, KeyRound, LayoutDashboard, LayoutGrid, Link, Mail, MapPin, Pencil, Phone, Plus, Rocket, Search, Settings, Shield, Timer, Trash2, TrendingUp, Upload, UserPlus, UserRound, Users, X } from 'lucide-react';
 export const ICONS = {
   'arrow-right': ArrowRight,
   bell: Bell,
@@ -18,7 +18,9 @@ export const ICONS = {
   download: Download,
   dumbbell: Dumbbell,
   ellipsis: Ellipsis,
+  'file-chart-column': FileChartColumn,
   'file-text': FileText,
+  gauge: Gauge,
   info: Info,
   'key-round': KeyRound,
   'layout-dashboard': LayoutDashboard,
@@ -33,6 +35,7 @@ export const ICONS = {
   search: Search,
   settings: Settings,
   shield: Shield,
+  timer: Timer,
   'trash-2': Trash2,
   'trending-up': TrendingUp,
   upload: Upload,

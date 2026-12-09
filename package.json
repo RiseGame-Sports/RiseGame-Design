@@ -1,6 +1,6 @@
 {
   "name": "@risegame/design-system",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "RiseGame design system: tokens, base styles, brand marks and React components.",
   "private": true,
   "type": "module",

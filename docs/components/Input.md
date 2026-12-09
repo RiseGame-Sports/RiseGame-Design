@@ -1,6 +1,6 @@
 # Input
 
-Single-line text field. 4px radius, hairline border, accent border on focus.
+Single-line text field. 4px radius (12px, `radius-app-control`, in the RiseGame app), hairline border, accent border on focus.
 
     <Input placeholder="Parent email" icon="mail" />
 

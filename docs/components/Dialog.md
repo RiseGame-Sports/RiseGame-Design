@@ -9,4 +9,4 @@ Centered modal over a 60% black scrim, used to confirm a slot booking, close sig
 
 Notes
 - The scrim is positioned absolute: give the containing screen position:relative.
-- 8px radius, one overlay shadow. Destructive actions still use the normal palette, never red.
+- 8px radius (16px, `radius-app-card`, in the RiseGame app), one overlay shadow. Destructive actions still use the normal palette, never red.

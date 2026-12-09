@@ -17,6 +17,7 @@ Spacing
 Outline
 - The card border is a 1px gray hairline: `border-section` (#D6D6D6) on light, `border-dark` (#2E2E2E) on dark.
 - Steve, 2026-12-01: too much green on the screen, so the hairline replaces the 1px accent outline of option C (2026-11-27). Green stays on the one primary button, selected states and the active tab.
+- In the RiseGame app the card takes the 16px app radius (`radius-app-card`). Printed section cards keep 8px with no shadow.
 
 Don't
 - Use dashed borders, accent borders, or a label set into the border line (the live Tracker style).

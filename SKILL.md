@@ -4,7 +4,7 @@ description: Use this skill to generate well-branded interfaces and assets for R
 user-invocable: true
 ---
 
-Start with `docs/brand-book.md`: the brand rules, where green goes and the hierarchy for every screen.
+Start with `docs/brand-book.md`: the brand rules, where green goes and the hierarchy for every screen. For the RiseGame mobile app, also read its **Results on My games** and **The RiseGame app** sections: the app uses the `radius-app-*` radii, not the web ones.
 
 Then use what you need:
 
