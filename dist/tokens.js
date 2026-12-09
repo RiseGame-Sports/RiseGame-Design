@@ -13,7 +13,7 @@ export const tokens = {
    {
     "name": "rg-black",
     "value": "#000000",
-    "usage": "The black field: marketing bands, dark chrome page ground, label colour on the accent. Locked Sep 5 2026."
+    "usage": "The black field: marketing bands, dark chrome page ground, label color on the accent. Locked Sep 5 2026."
    },
    {
     "name": "rg-ink",
@@ -58,7 +58,7 @@ export const tokens = {
    {
     "name": "rg-trail",
     "value": "#78f951",
-    "usage": "Logo trail pixels. Marks only, never a UI fill or a second button colour."
+    "usage": "Logo trail pixels. Marks only, never a UI fill or a second button color."
    },
    {
     "name": "rg-dark-surface",
@@ -198,7 +198,7 @@ export const tokens = {
    {
     "name": "score-high",
     "value": "{rg-accent}",
-    "usage": "Top of the evaluation scale only. Never urgency colours."
+    "usage": "Top of the evaluation scale only. Never urgency colors."
    },
    {
     "name": "score-mid",
@@ -352,7 +352,7 @@ export const tokens = {
       "fontSize": "14px",
       "lineHeight": 1.55,
       "fontWeight": 400,
-      "sample": "Mon Oct 12 · Won 3–0 · Final",
+      "sample": "Mon Oct 12 · Won 3-0 · Final",
       "usage": "Meta lines, hints."
      },
      {
@@ -829,7 +829,7 @@ export const tokens = {
    {
     "name": "dur",
     "value": "180ms",
-    "usage": "Hover and colour swaps."
+    "usage": "Hover and color swaps."
    },
    {
     "name": "dur-slow",
